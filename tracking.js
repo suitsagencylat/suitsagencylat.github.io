@@ -67,6 +67,18 @@ var SUITS_META  = '1770598540784117';   // se ve asi: 1234567890123456
     // Se detecta por el destino del enlace: no hay que marcar cada boton.
     var reglas = [
         {
+            // Mide la apertura del enlace centralizado, no una firma confirmada.
+            test: function (h) { return /^(?:https:\/\/suitsagency\.lat)?\/invitacion\/?(?:[?#].*)?$/.test(h); },
+            ga4: 'abrir_invitacion',
+            meta: null
+        },
+        {
+            // Clic manual en el enlace de BIGO si el navegador no redirige.
+            test: function (h) { return /^https:\/\/slink\.bigovideo\.tv\//.test(h); },
+            ga4: 'clic_invitacion_bigo',
+            meta: null
+        },
+        {
             test:  function (h) { return /wa\.me|api\.whatsapp|chat\.whatsapp/.test(h); },
             ga4:   'contacto_whatsapp',
             meta:  'Contact'

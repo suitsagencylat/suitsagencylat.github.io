@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, follow">
+  <title>Invitación oficial | Suits Agency</title>
+  <link rel="icon" href="/favicon.ico">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #050508; color: #fff; font: 16px/1.5 system-ui, sans-serif; padding: 24px; }
+    main { width: 100%; max-width: 420px; text-align: center; }
+    img { width: 70px; height: 70px; object-fit: contain; }
+    h1 { font-size: clamp(24px, 6vw, 32px); line-height: 1.15; margin: 20px 0 12px; }
+    p { color: #bec3cc; margin: 0 0 24px; }
+    a { display: block; padding: 14px 18px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+    a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+    #bigo-invitation { background: #00e8ff; color: #050508; }
+    .help { margin-top: 12px; color: #5ce696; border: 1px solid #25a65a; }
+    .back { font-size: .9rem; color: #bec3cc; }
+  </style>
+  <script src="/tracking.js" defer></script>
+</head>
+<body>
+  <main>
+    <img src="/logo.png" alt="Suits Agency">
+    <h1>Invitación oficial de Suits Agency</h1>
+    <p>Estamos abriendo Bigo Live. Si no se abre automáticamente, toca el botón.</p>
+    <!-- ÚNICO enlace de BIGO a actualizar cuando venza. Mantener /invitacion/ como URL pública. -->
+    <a id="bigo-invitation" href="https://slink.bigovideo.tv/MTpRpc?new_source=5">Abrir invitación en Bigo Live</a>
+    <a class="help" href="https://wa.me/595982678695">Necesito ayuda por WhatsApp</a>
+    <a class="back" href="/registro/">Volver a los pasos de registro</a>
+    <noscript><p>Usa el botón para abrir la invitación.</p></noscript>
+  </main>
+  <script>
+    // El mismo href se usa para la redirección y el botón de respaldo.
+    // No repetir el enlace en scripts, anuncios o páginas.
+    const invitation = document.getElementById('bigo-invitation');
+    window.location.replace(invitation.href);
+  </script>
+</body>
+</html>
