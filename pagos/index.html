@@ -39,6 +39,8 @@
         /* Gancho de la pagina: la pregunta que trae a la gente aca.
            El titulo "Tabla de Remuneracion" vive ahora solo sobre la tabla. */
         .pagos-gancho { text-align: center; margin-bottom: 26px; }
+        .pagos-gancho a { color: var(--accent-blue); text-decoration: underline; text-underline-offset: 3px; }
+        #calculadora, #tabla-pagos, #primer-mes, #requisitos-remuneracion { scroll-margin-top: 110px; }
         .pagos-gancho h1 {
             margin: 0;
             font-family: var(--font-display);
@@ -623,11 +625,11 @@
                 <p>
                     En Bigo Live puedes generar ingresos por los regalos virtuales que recibes al transmitir.
                     Como emisor oficial, también puedes obtener remuneración por metas si cumples los requisitos.
-                    Consulta la tabla mensual y calcula tu estimación según las semillas y las horas que acumules.
+                    Consulta la <a href="#tabla-pagos">tabla mensual de pagos</a> o usa la <a href="#calculadora">calculadora de remuneración</a> según las semillas y las horas que acumules.
                 </p>
             </header>
 
-            <div class="aparato">
+            <div class="aparato" id="calculadora">
 
                 <div class="ap-cab">
                     <h2><i class="fa-solid fa-calculator"></i> Calculadora de Remuneración</h2>
@@ -735,21 +737,21 @@
 
                 <div class="tabla-cab">
                     <div>
-                        <h2>Tabla de pagos de Bigo Live</h2>
+                        <h2 id="tabla-pagos">Tabla de pagos de Bigo Live</h2>
                         <p>Oficial de Bigo Live</p>
                     </div>
                     <span class="sello-horas"><b>44</b> horas</span>
                 </div>
 
                 <div class="table-wrapper">
-                    <table id="paymentTable">
+                    <table id="paymentTable" aria-labelledby="tabla-pagos">
                         <thead>
                             <tr>
-                                <th>Meta mensual<br>de semillas</th>
-                                <th>Valor en<br>monedero USD</th>
+                                <th scope="col">Meta mensual<br>de semillas</th>
+                                <th scope="col">Valor en<br>monedero USD</th>
                                 <th class="col-mas" aria-hidden="true">+</th>
-                                <th>Remuneración<br>Bigo Live USD</th>
-                                <th class="col-total">Ganancia<br>total USD</th>
+                                <th scope="col">Remuneración<br>Bigo Live USD</th>
+                                <th scope="col" class="col-total">Ganancia<br>total USD</th>
                             </tr>
                         </thead>
                         <tbody id="paymentTableBody">
@@ -946,16 +948,16 @@
                 <p>Estos valores corresponden al monedero, antes de posibles costos de retiro. No incluyen la remuneración adicional por alcanzar una meta como emisor oficial.</p>
 
                 <h3>¿Cuánto paga Bigo Live por 10.000 semillas?</h3>
-                <p>En la tabla mensual, 10.000 semillas representan unos 48 USD de monedero. Un emisor oficial que alcanza esa meta y completa las 44 horas requeridas puede sumar 74 USD de remuneración, para un total estimado de <strong>122 USD</strong>. En el primer mes y con menos horas, la remuneración se calcula conforme a las condiciones explicadas abajo.</p>
+                <p>En la tabla mensual, 10.000 semillas representan unos 48 USD de monedero. Un emisor oficial que alcanza esa meta y completa las 44 horas requeridas puede sumar 74 USD de remuneración, para un total estimado de <strong>122 USD</strong>. En el <a href="#primer-mes">primer mes</a> y con menos horas, la remuneración se calcula conforme a las <a href="#requisitos-remuneracion">condiciones explicadas abajo</a>.</p>
 
                 <h3>¿Bigo Live paga por transmitir?</h3>
                 <p>Las horas por sí solas no garantizan ingresos. Los regalos aportan semillas al monedero y los emisores oficiales pueden recibir remuneración adicional al alcanzar una meta y cumplir las condiciones aplicables. Bigo Live valida el importe final y paga directamente al emisor.</p>
-                <p>Si quieres aprender a transmitir y monetizar tu contenido, consulta <a href="https://suitsagency.lat/registro/">cómo postularte gratis como emisor oficial</a> con Suits Agency o revisa los <a href="https://suitsagency.lat/academia/">tutoriales de la academia</a>.</p>
+                <p>Si quieres aprender <a href="/como-ganar-dinero-en-bigo-live/">cómo ganar dinero en Bigo Live desde casa</a>, consulta la guía del blog. También puedes ver <a href="https://suitsagency.lat/registro/">cómo postularte gratis como emisor oficial</a> con Suits Agency o revisa los <a href="https://suitsagency.lat/academia/">tutoriales de la academia</a>.</p>
                 <p class="revision">Valores referenciales basados en la tabla mensual de esta página. Revisión del contenido: <time datetime="2026-12-22">22 de diciembre de 2026</time>.</p>
             </article>
 
             <article class="bloque">
-                <h3><i class="fa-solid fa-list-check"></i> Para cobrar se deben cumplir dos requisitos</h3>
+                <h3 id="requisitos-remuneracion"><i class="fa-solid fa-list-check"></i> Para cobrar se deben cumplir dos requisitos</h3>
                 <p>Tu <strong>meta</strong> son las semillas. Las <strong>horas</strong> son el requisito que habilita ese pago. Hacen falta las dos.</p>
                 <ul class="escala">
                     <li><span class="e-ok">Con 44 horas o más</span> cobras la remuneración completa</li>
@@ -968,7 +970,7 @@
             </article>
 
             <article class="bloque destacado">
-                <h3><i class="fa-solid fa-seedling"></i> ¿Recién empiezas? Tu primer mes es distinto</h3>
+                <h3 id="primer-mes"><i class="fa-solid fa-seedling"></i> ¿Recién empiezas? Tu primer mes es distinto</h3>
                 <p>Si entras a mitad de mes y no llegas a las 44 horas, no te preocupes: Bigo te paga <strong>proporcional</strong>.</p>
 
                 <p class="sub"><strong>¿Qué quiere decir proporcional?</strong> Que cobras el mismo porcentaje de horas que hiciste. Las 44 horas son el 100% del mes: con 22 horas cobras el 50%, con 29 horas el 66% y con 36 horas el 82%.</p>
