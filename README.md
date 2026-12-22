@@ -956,3 +956,13 @@ los dos bordes en vez de dejarla bajar de renglón.
   implícitas dentro de cada meta.
 - El badge del hero se eliminó junto con su CSS: repetía la leyenda
   del header.
+
+
+## SEO y respuestas generativas (diciembre 2026)
+
+- Tratar SEO, GEO y AEO como una misma estrategia de contenido útil y verificable. No garantizar posiciones ni menciones en respuestas de IA.
+- Mantener la portada enfocada en marca y categoría; pagos en estimaciones, tabla y calculadora; academia en primeros pasos y tutoriales; registro en cómo convertirse en emisor; soporte en preguntas frecuentes. No repetir títulos o duplicar artículos para variantes de la misma consulta.
+- Mantener el eslogan de portada y el H1 de pagos. Los títulos y descripciones para búsqueda y redes deben ser coherentes con el contenido visible. El JSON-LD identifica a la organización y el sitio con IDs estables y asocia las cinco páginas públicas; no inventar testimonios, valoraciones, credenciales ni ingresos.
+- Por decisión del dueño, actualizar el sitemap solo al terminar las etapas y revisar las nuevas URLs públicas. Mantener robots.txt y las exclusiones existentes. La nueva ruta /invitacion/ es una redirección con noindex, no una página SEO; cambiar únicamente el enlace en invitacion/index.html cuando venza.
+- Las condiciones de pago y la lógica de la calculadora quedan fuera de esta fase hasta su revisión independiente con el dueño. No añadir ni publicar importes o políticas nuevas sin confirmar.
+- Medir resultados con Search Console y GA4; distinguir clics de invitación de firmas aprobadas. Revisar la configuración de búsqueda generativa de Google si aparece disponible en Search Console.
