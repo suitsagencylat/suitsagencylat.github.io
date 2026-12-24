@@ -605,6 +605,31 @@
 .tabla-oficial {margin:34px 0 22px;min-width:0;}
 #paymentTable td{font-variant-numeric:tabular-nums}
 @media(max-width:430px){#paymentTable td{font-size:.73rem;white-space:nowrap}}
+/* Distribución editorial semanal; los controles y la tabla conservan su estilo. */
+.pagos-nuevo .pay-hero{max-width:760px;margin:0 auto 22px;text-align:center}
+.pagos-nuevo .pay-hero p{max-width:65ch;margin:0 auto;text-align:left}
+.pagos-nuevo .week-kpis{max-width:760px;margin-left:auto;margin-right:auto;text-align:center}
+.pagos-nuevo .weekly-info{width:100%;max-width:760px;margin:0 auto 16px;padding:clamp(16px,3vw,26px);text-align:left}
+.pagos-nuevo .weekly-info h2{text-align:center;font-size:clamp(1.22rem,3.5vw,1.5rem);line-height:1.35;margin:0 auto 18px;max-width:32ch;text-wrap:balance}
+.pagos-nuevo .weekly-info p,.pagos-nuevo .weekly-info ul{max-width:66ch;margin-left:auto;margin-right:auto;text-align:left;color:#d1dbe7;font-size:.94rem;line-height:1.65}
+.pagos-nuevo .weekly-info>p:last-child{margin-bottom:0}
+.pagos-nuevo .weekly-info ul:not(.pay-links){padding-left:20px;margin-top:0;margin-bottom:0}
+.pagos-nuevo .weekly-info li{padding-left:3px;margin:0 0 11px;color:#d1dbe7;font-size:.94rem;line-height:1.65}
+.pagos-nuevo .weekly-info li:last-child{margin-bottom:0}
+.pagos-nuevo .weekly-info li::marker{color:var(--accent-blue,#00e8ff)}
+.pagos-nuevo .weekly-info .pay-note{max-width:66ch;margin-top:16px;padding:12px 14px;background:rgba(0,232,255,.045);border-left:2px solid rgba(0,232,255,.4);border-radius:0 8px 8px 0;font-size:.84rem;line-height:1.55}
+.pagos-nuevo .weekly-changes li strong{display:block;margin-bottom:2px;color:#fff}
+.pagos-nuevo .weekly-info .pay-linklist{justify-content:center;margin:18px auto 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.1);gap:6px 16px;text-align:center}
+.pagos-nuevo .weekly-info .pay-linklist a{justify-content:center;padding:4px 8px;min-height:40px}
+@media(max-width:520px){
+.pagos-nuevo .pay-hero{margin-bottom:18px}
+.pagos-nuevo .weekly-info{padding:17px 15px;margin-bottom:12px}
+.pagos-nuevo .weekly-info h2{margin-bottom:14px}
+.pagos-nuevo .weekly-info p,.pagos-nuevo .weekly-info li{font-size:.92rem;line-height:1.65}
+.pagos-nuevo .weekly-info li{margin-bottom:12px}
+.pagos-nuevo .weekly-info .pay-linklist{flex-direction:column;align-items:center;gap:0}
+.pagos-nuevo .weekly-info .pay-linklist a{min-height:36px}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -788,9 +813,9 @@
  <p class="niveles-nota">Las dos columnas se suman: el valor aproximado de tu monedero más la remuneración adicional de la meta.</p>
  <p class="niveles-nota">Con 9 horas válidas o más y una meta alcanzada, corresponde el 100 %. Con actividad válida inferior a 9 horas corresponde el 50 %. La tabla muestra el total de referencia al 100 %.</p>
  <p class="niveles-nota">El monedero real depende de las semillas recibidas. Si acumulas más de 100.000 semillas en una semana, consulta la condición aplicable con tu agente.</p></section>
-<section class="pay-panel" id="requisitos-remuneracion"><h2>¿Cómo se contabilizan las horas y cuándo se acredita?</h2><ul><li>La semana va de lunes a domingo.</li><li>El mínimo de actividad válida es de 30 minutos por día y el máximo contabilizado es de 3 horas al día.</li><li>Si alcanzas una meta de semillas y completas 9 horas válidas o más, recibes el 100 % de la remuneración correspondiente. Con actividad válida inferior a 9 horas, corresponde el 50 %.</li><li>La remuneración adicional de la semana se acredita el miércoles siguiente, una vez validados los resultados.</li></ul><p class="pay-note">Las semillas recibidas en tus transmisiones forman parte de tu monedero. No confundas el saldo disponible con la meta de semillas de la semana.</p></section>
-<section class="pay-panel"><h2>¿Quién puede elegir esta modalidad?</h2><p>Los pagos semanales están disponibles para emisores que hayan firmado durante los últimos seis meses. Si estás empezando con nuestra agencia, puedes solicitar esta opción al registrarte. Si ya eres emisor oficial, consulta con tu agente para verificar si puedes elegirla.</p></section>
-<section class="pay-panel"><h2>¿Cómo cambiar de modalidad?</h2><ul><li><strong>De semanal a mensual:</strong> solicita el cambio a tu agente hasta el día 20 del mes. Las solicitudes posteriores no se aplican al mes siguiente.</li><li><strong>De mensual a semanal:</strong> si finalizas tu contrato durante el mes para cambiar a semanal, pierdes la remuneración extra mensual de ese mes. Consulta a tu agente antes de finalizar el contrato.</li><li><strong>Al alcanzar 250.000 semillas:</strong> los emisores semanales que alcancen 250.000 semillas o más durante un mes calendario completo deben pasar a la modalidad mensual el mes siguiente.</li></ul><div class="pay-linklist"><a href="/registro/">Conoce el proceso de registro</a><a href="/soporte/">Centro de soporte</a><a href="/pagos/">Comparar ambas modalidades</a></div></section></main><script>
+<section class="pay-panel weekly-info" id="requisitos-remuneracion"><h2>¿Cómo se contabilizan las horas y cuándo se acredita?</h2><ul><li>La semana va de lunes a domingo.</li><li>El mínimo de actividad válida es de 30 minutos por día y el máximo contabilizado es de 3 horas al día.</li><li>Si alcanzas una meta de semillas y completas 9 horas válidas o más, recibes el 100 % de la remuneración correspondiente. Con actividad válida inferior a 9 horas, corresponde el 50 %.</li><li>La remuneración adicional de la semana se acredita el miércoles siguiente, una vez validados los resultados.</li></ul><p class="pay-note">Las semillas recibidas en tus transmisiones forman parte de tu monedero. No confundas el saldo disponible con la meta de semillas de la semana.</p></section>
+<section class="pay-panel weekly-info"><h2>¿Quién puede elegir esta modalidad?</h2><p>Los pagos semanales están disponibles para emisores que hayan firmado durante los últimos seis meses. Si estás empezando con nuestra agencia, puedes solicitar esta opción al registrarte. Si ya eres emisor oficial, consulta con tu agente para verificar si puedes elegirla.</p></section>
+<section class="pay-panel weekly-info weekly-changes"><h2>¿Cómo cambiar de modalidad?</h2><ul><li><strong>De semanal a mensual:</strong> solicita el cambio a tu agente hasta el día 20 del mes. Las solicitudes posteriores no se aplican al mes siguiente.</li><li><strong>De mensual a semanal:</strong> si finalizas tu contrato durante el mes para cambiar a semanal, pierdes la remuneración extra mensual de ese mes. Consulta a tu agente antes de finalizar el contrato.</li><li><strong>Al alcanzar 250.000 semillas:</strong> los emisores semanales que alcancen 250.000 semillas o más durante un mes calendario completo deben pasar a la modalidad mensual el mes siguiente.</li></ul><div class="pay-linklist"><a href="/registro/">Conoce el proceso de registro</a><a href="/soporte/">Centro de soporte</a><a href="/pagos/">Comparar ambas modalidades</a></div></section></main><script>
 (function(){
 const levels=[[1000,550],[2000,1100],[4500,2500],[8000,4400],[13000,7200],[20000,10500],[32000,16900],[45000,23800],[60000,31800],[100000,53600]];
 function estimate(s,h){
