@@ -60,6 +60,62 @@
 @media(prefers-reduced-motion:reduce){.pagos-nuevo *{scroll-behavior:auto!important}}
 
 .cross-support{scroll-margin-top:110px}.cross-support .pay-eyebrow{margin-bottom:6px}.cross-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}.cross-option{border-radius:11px;padding:13px;border:1px solid rgba(0,232,255,.23);background:rgba(0,232,255,.045);min-width:0}.cross-option h3{color:#00e8ff;font-size:.96rem;line-height:1.25;margin-bottom:8px}.cross-option p{font-size:.88rem;margin:0}.cross-weekly{border-color:rgba(158,0,255,.35);background:rgba(158,0,255,.08)}.cross-weekly h3{color:#c6a3ff}.pay-card li a{font-size:inherit}.pay-card.weekly li a{color:#c6a3ff}@media(max-width:520px){.cross-grid{grid-template-columns:1fr;gap:8px}.cross-option{padding:11px}}
+/* Armonización local con el Centro de Soporte; sin modificar componentes de cálculo. */
+.pagos-nuevo .pay-hero{max-width:650px;margin:0 auto 22px;text-align:center}
+.pagos-nuevo .pay-hero h1{font-family:var(--font-clean,Inter,sans-serif);font-size:clamp(1.5rem,5vw,1.8rem);line-height:1.22;font-weight:700;letter-spacing:0;margin:0 auto 10px;text-wrap:balance;color:#fff}
+.pagos-nuevo .pay-eyebrow{font-family:var(--font-clean,Inter,sans-serif);font-size:.7rem;letter-spacing:1.7px;line-height:1.45;color:var(--accent-blue);font-weight:600;margin-bottom:8px}
+.pagos-nuevo .pay-hero p{max-width:62ch;margin:0 auto;text-align:left;font-size:.88rem;line-height:1.55;color:#cbd2dc}
+.pagos-nuevo>.pay-panel{width:100%;max-width:650px;margin:0 auto 12px;border:1px solid var(--glass-border);border-radius:12px;padding:18px 20px;background:rgba(255,255,255,.03);text-align:left}
+.pagos-nuevo>.pay-panel h2{font-family:var(--font-clean,Inter,sans-serif);font-size:1.03rem;font-weight:700;line-height:1.35;color:#fff;margin:0 0 12px;text-align:left;letter-spacing:0}
+.pagos-nuevo>.pay-panel h3{font-family:var(--font-clean,Inter,sans-serif);font-size:.9rem;line-height:1.35;color:#fff;margin:0 0 8px}
+.pagos-nuevo>.pay-panel p,.pagos-nuevo>.pay-panel li{font-family:var(--font-clean,Inter,sans-serif);font-size:.85rem;line-height:1.55;color:#cbd2dc;text-align:left;margin:0 0 10px}
+.pagos-nuevo>.pay-panel>p:last-child{margin-bottom:0}
+.pagos-nuevo>.pay-panel ul:not(.pay-links){margin:0 0 10px;padding-left:18px}
+.pagos-nuevo>.pay-panel li{margin-bottom:6px}
+.pagos-nuevo>.pay-panel li::marker{color:var(--accent-blue)}
+.pagos-nuevo>.pay-panel .pay-note{font-size:.8rem;line-height:1.55;color:#bfcada;margin:10px 0 0}
+.pagos-nuevo>.pay-panel a:not(.pay-cta){color:var(--accent-blue);text-underline-offset:3px}
+@media(max-width:480px){
+.pagos-nuevo .pay-hero{margin-bottom:18px}
+.pagos-nuevo>.pay-panel{padding:14px 15px;margin-bottom:10px}
+.pagos-nuevo>.pay-panel h2{font-size:1rem;margin-bottom:10px}
+.pagos-nuevo>.pay-panel p,.pagos-nuevo>.pay-panel li{font-size:.85rem;line-height:1.55}
+}
+
+/* Solo /pagos/: comparación compacta, basada en los bloques de Soporte. */
+.pagos-nuevo{--ancho:650px}
+.pagos-nuevo .pay-grid{gap:10px;margin:0 auto 14px}
+.pagos-nuevo .pay-card{border:1px solid var(--glass-border);border-radius:12px;background:rgba(255,255,255,.03);padding:16px 14px;min-width:0}
+.pagos-nuevo .pay-card.weekly{border-color:rgba(158,0,255,.28);background:rgba(158,0,255,.045)}
+.pagos-nuevo .pay-card h2{font-family:var(--font-clean,Inter,sans-serif);font-size:1rem;line-height:1.3;letter-spacing:0;margin:0 0 10px}
+.pagos-nuevo .pay-card .pay-kpi{font-family:var(--font-clean,Inter,sans-serif);font-size:1.48rem;letter-spacing:-.5px;line-height:1.15;font-weight:700;white-space:nowrap;margin:0 0 6px}
+.pagos-nuevo .pay-card p{font-size:.82rem;line-height:1.45;color:#cbd2dc;margin:0 0 8px}
+.pagos-nuevo .pay-card ul{gap:5px;margin:6px 0 12px}
+.pagos-nuevo .pay-card li{font-size:.79rem;line-height:1.45;margin:0;gap:6px;padding:6px 0 0}
+.pagos-nuevo .pay-card li i{flex-shrink:0}
+.pagos-nuevo .pay-card .pay-cta{font-size:.8rem;line-height:1.3;padding:10px 8px;min-height:42px}
+.pagos-nuevo .pay-recommendation h2{text-align:center;font-size:1.08rem}
+.pagos-nuevo .pay-recommendation .rec-lead{font-size:.88rem;line-height:1.5;color:#e1e8f0;margin:0 0 10px;text-align:left}
+.pagos-nuevo .pay-recommendation .rec-lead strong{color:var(--accent-blue)}
+.pagos-nuevo .pay-recommendation .rec-points{list-style:none;padding:0;margin:0}
+.pagos-nuevo .pay-recommendation .rec-points li{font-size:.85rem;line-height:1.55;text-align:left;margin:0;padding:7px 0 7px 10px;border-left:2px solid rgba(0,232,255,.33)}
+.pagos-nuevo .pay-recommendation .rec-points li+li{margin-top:5px}
+.pagos-nuevo .pay-recommendation .rec-points li:last-child{padding-bottom:0}
+.pagos-nuevo .cross-support .cross-option{padding:12px;border-radius:10px}
+.pagos-nuevo .cross-support .cross-option p{margin-bottom:0;font-size:.83rem;line-height:1.55}
+.pagos-nuevo .cross-support .cross-weekly h3{color:#c6a3ff}
+.pagos-nuevo .cross-support .cross-monthly h3{color:var(--accent-blue)}
+.pagos-nuevo .pay-linklist{font-size:.8rem;gap:4px 12px}
+@media(max-width:480px){
+.pagos-nuevo .pay-grid{gap:8px}
+.pagos-nuevo .pay-card{padding:12px 10px}
+.pagos-nuevo .pay-card h2{font-size:.9rem}
+.pagos-nuevo .pay-card .pay-kpi{font-size:1.25rem}
+.pagos-nuevo .pay-card .pay-cta{font-size:.76rem;padding:8px 5px}
+.pagos-nuevo .pay-card li{font-size:.76rem;gap:5px}
+}
+@media(max-width:350px){.pagos-nuevo .pay-grid{grid-template-columns:1fr}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -117,7 +173,7 @@
 <article class="pay-card weekly"><h2><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h2><div class="pay-kpi">9 HORAS</div><p>Para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 1.000 semillas por semana</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 3 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Lunes a domingo; acreditación el miércoles siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Sin restricción por soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/semanal/">Ver pagos semanales <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
 <article class="pay-card"><h2><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h2><div class="pay-kpi">44 HORAS</div><p>Para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 2.000 semillas por mes</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 2 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Mes calendario; acreditación alrededor del día 5 siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Condiciones de soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/mensual/">Ver pagos mensuales <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
 </section>
-<section class="pay-panel"><h2>¿Qué opción me conviene?</h2><p><strong>Si estás empezando en BIGO LIVE, nuestra agencia te recomienda comenzar con los pagos mensuales.</strong> Es normal que durante tus primeras transmisiones todavía no recibas suficientes regalos. Esta modalidad te permite acumular semillas durante el mes mientras aprendes a desenvolverte frente a la cámara y construyes tu audiencia.</p><p>Además, durante tu primer mes la remuneración correspondiente a la meta alcanzada es proporcional a las horas válidas de transmisión. Cuando hayas adquirido experiencia y acumules semillas con mayor regularidad, podrás evaluar con tu agente si los pagos semanales se adaptan mejor a ti.</p></section>
+<section class="pay-panel pay-recommendation"><h2>¿Qué opción me conviene?</h2><p class="rec-lead">Si estás empezando, nuestra agencia te recomienda los <strong>pagos mensuales.</strong></p><ul class="rec-points"><li><strong>Tiempo para crecer.</strong> Si al principio recibes pocos regalos, puedes acumular semillas durante todo el mes mientras ganas confianza y construyes tu audiencia.</li><li><strong>Tu primer mes.</strong> Si alcanzas una meta de semillas, la remuneración es proporcional a tus horas válidas.</li><li><strong>Cuando tengas experiencia.</strong> Si acumulas semillas con regularidad, evalúa con tu agente si te convienen los pagos semanales.</li></ul></section>
 <section class="pay-panel cross-support" id="soporte-cruzado" aria-labelledby="cross-support-heading"><span class="pay-eyebrow">Entiende tus semillas</span><h2 id="cross-support-heading">¿Qué es el soporte cruzado?</h2><p>Es recibir semillas de otros emisores oficiales de Latinoamérica (LATAM). No se consideran soporte cruzado las semillas recibidas de agentes ni de emisores oficiales de la región de Estados Unidos y Canadá.</p><div class="cross-grid"><div class="cross-option cross-weekly"><h3><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h3><p>Sin restricción por soporte cruzado ni por origen de las semillas.</p></div><div class="cross-option cross-monthly"><h3><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h3><p>Si más del 50 % de las semillas proviene del soporte cruzado, no corresponde la remuneración extra de ese mes.</p></div></div><p class="pay-note">Esta condición afecta la remuneración adicional por metas, no las semillas recibidas en tu monedero.</p></section>
 <section class="pay-panel"><h2>¿Cuánto valen las semillas de BIGO LIVE?</h2><p>210 semillas equivalen aproximadamente a 1 USD en tu monedero: 1.000 semillas son 4,76 USD y 10.000 semillas son 47,62 USD. Ese saldo es distinto de la remuneración adicional por metas que puedes recibir al cumplir las condiciones del programa. Las horas por sí solas no garantizan ingresos.</p><h3>Consulta las tablas y calculadoras</h3><nav class="pay-linklist" aria-label="Accesos directos de pagos"><a id="calculadora" href="/pagos/mensual/#calculadora">Calculadora mensual</a><a id="tabla-pagos" href="/pagos/mensual/#tabla-pagos">Tabla mensual</a><a id="primer-mes" href="/pagos/mensual/#primer-mes">Tu primer mes</a><a id="requisitos-remuneracion" href="/pagos/mensual/#requisitos-remuneracion">Requisitos mensuales</a><a id="valor-semillas" href="/pagos/mensual/#valor-semillas">Valor de las semillas</a><a href="/pagos/semanal/#calculadora">Calculadora semanal</a><a href="/pagos/semanal/#tabla-pagos">Tabla semanal</a></nav></section>
 <section class="pay-panel"><h2>¿Tienes dudas antes de elegir?</h2><p>Revisa el <a href="/soporte/">centro de soporte</a> o conoce nuestro <a href="/registro/">proceso de registro</a>. Si ya perteneces a Suits Agency, tu agente puede orientarte.</p></section></main><script>
