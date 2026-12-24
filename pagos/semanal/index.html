@@ -635,6 +635,37 @@
 .pagos-nuevo .tabla-oficial .niveles-nota:first-of-type{margin-top:14px}
 @media(max-width:480px){.pagos-nuevo .tabla-oficial .niveles-nota{font-size:.82rem;line-height:1.55;padding:0 3px}}
 
+/* Armonización local con el Centro de Soporte; sin modificar componentes de cálculo. */
+.pagos-nuevo .pay-hero{max-width:650px;margin:0 auto 22px;text-align:center}
+.pagos-nuevo .pay-hero h1{font-family:var(--font-clean,Inter,sans-serif);font-size:clamp(1.5rem,5vw,1.8rem);line-height:1.22;font-weight:700;letter-spacing:0;margin:0 auto 10px;text-wrap:balance;color:#fff}
+.pagos-nuevo .pay-eyebrow{font-family:var(--font-clean,Inter,sans-serif);font-size:.7rem;letter-spacing:1.7px;line-height:1.45;color:var(--accent-blue);font-weight:600;margin-bottom:8px}
+.pagos-nuevo .pay-hero p{max-width:62ch;margin:0 auto;text-align:left;font-size:.88rem;line-height:1.55;color:#cbd2dc}
+.pagos-nuevo>.pay-panel{width:100%;max-width:650px;margin:0 auto 12px;border:1px solid var(--glass-border);border-radius:12px;padding:18px 20px;background:rgba(255,255,255,.03);text-align:left}
+.pagos-nuevo>.pay-panel h2{font-family:var(--font-clean,Inter,sans-serif);font-size:1.03rem;font-weight:700;line-height:1.35;color:#fff;margin:0 0 12px;text-align:left;letter-spacing:0}
+.pagos-nuevo>.pay-panel h3{font-family:var(--font-clean,Inter,sans-serif);font-size:.9rem;line-height:1.35;color:#fff;margin:0 0 8px}
+.pagos-nuevo>.pay-panel p,.pagos-nuevo>.pay-panel li{font-family:var(--font-clean,Inter,sans-serif);font-size:.85rem;line-height:1.55;color:#cbd2dc;text-align:left;margin:0 0 10px}
+.pagos-nuevo>.pay-panel>p:last-child{margin-bottom:0}
+.pagos-nuevo>.pay-panel ul:not(.pay-links){margin:0 0 10px;padding-left:18px}
+.pagos-nuevo>.pay-panel li{margin-bottom:6px}
+.pagos-nuevo>.pay-panel li::marker{color:var(--accent-blue)}
+.pagos-nuevo>.pay-panel .pay-note{font-size:.8rem;line-height:1.55;color:#bfcada;margin:10px 0 0}
+.pagos-nuevo>.pay-panel a:not(.pay-cta){color:var(--accent-blue);text-underline-offset:3px}
+@media(max-width:480px){
+.pagos-nuevo .pay-hero{margin-bottom:18px}
+.pagos-nuevo>.pay-panel{padding:14px 15px;margin-bottom:10px}
+.pagos-nuevo>.pay-panel h2{font-size:1rem;margin-bottom:10px}
+.pagos-nuevo>.pay-panel p,.pagos-nuevo>.pay-panel li{font-size:.85rem;line-height:1.55}
+}
+/* Solo /pagos/semanal/: se mantiene el ancho de aparato y tabla. */
+.pagos-nuevo .week-kpis{max-width:650px;margin:0 auto 18px;text-align:center}
+.pagos-nuevo .week-kpis>div{border:1px solid var(--glass-border);border-radius:12px;background:rgba(255,255,255,.03);padding:12px 8px}
+.pagos-nuevo .week-kpis strong{font-family:var(--font-clean,Inter,sans-serif);font-size:clamp(.95rem,3.6vw,1.25rem);line-height:1.25;white-space:nowrap}
+.pagos-nuevo .week-kpis span{font-size:.73rem;line-height:1.4}
+.pagos-nuevo .weekly-info h2{text-align:center}
+.pagos-nuevo .weekly-info .pay-note{padding:10px 12px}
+.pagos-nuevo .weekly-info .pay-linklist{gap:4px 12px;font-size:.8rem;margin-top:14px}
+@media(max-width:480px){.pagos-nuevo .week-kpis{gap:6px}.pagos-nuevo .week-kpis>div{padding:10px 6px}}
+
 </style>
 <script type="application/ld+json">
 {
