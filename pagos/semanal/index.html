@@ -803,25 +803,7 @@ function estimate(s,h){
  return {wallet,tier:tier[0],extra,total:wallet+extra,msg:'Estimación al '+(factor===1?'100':'50')+' % de la remuneración de la meta. La plataforma debe validar la actividad y las semillas.'};
 }
 
-function fmtUSD(n){return '
-<section class="social-section">
-<h2>SÍGUENOS</h2>
-<div class="social-icons">
-<a href="https://www.instagram.com/suitsagency.lat/" target="_blank" rel="noopener" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-<a href="https://www.tiktok.com/@suitsagency.lat" target="_blank" rel="noopener" class="social-link" aria-label="TikTok"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
-<a href="https://wa.me/595982678695" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
-</div>
-</section>
-
-<footer>
-<img src="https://suitsagency.lat/dino.png" alt="Bigo Dino" class="dino-mascot">
-
-&copy; 2026 Suits Agency | Agencia oficial BIGO LIVE. | <a href="https://suitsagency.lat/privacidad/" class="footer-link">Privacidad</a>
-</footer>
-
-</body>
-</html>
-+n.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function fmtUSD(n){return '$'+n.toLocaleString('es-AR',{minimumFractionDigits:2,maximumFractionDigits:2});}
 const nHoras=n=>n.toLocaleString('es-AR',{maximumFractionDigits:2}),nSem=n=>n.toLocaleString('es-AR');
 const currencyNames = {
             USD: "Dólar estadounidense", ARS: "Peso argentino", PYG: "Guaraní paraguayo",
