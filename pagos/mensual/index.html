@@ -569,6 +569,25 @@
         }
         .cerca.urgente i { color: var(--accent-blue); }
         .cerca.urgente b { color: var(--accent-blue); }
+/* Solo /pagos/mensual/: cabecera y lectura fuera del aparato y la tabla. */
+.pagos-gancho{max-width:650px;margin:0 auto 22px;text-align:center}
+.pagos-gancho .pay-context{display:inline-block;font-family:var(--font-clean,Inter,sans-serif);font-size:.7rem;letter-spacing:1.7px;text-transform:uppercase;color:var(--accent-blue);font-weight:600;line-height:1.45;margin-bottom:8px}
+.pagos-gancho h1{font-family:var(--font-clean,Inter,sans-serif);font-size:clamp(1.5rem,5vw,1.8rem);line-height:1.22;letter-spacing:0;font-weight:700;color:#fff;margin:0 auto 10px;text-wrap:balance}
+.pagos-gancho p{max-width:62ch;margin:0 auto;text-align:left;font-size:.88rem;line-height:1.55;color:#cbd2dc}
+.reglas-pago{width:100%;max-width:650px;margin:28px auto 0;gap:12px}
+.reglas-pago>.bloque{border-radius:12px;padding:18px 20px;background:rgba(255,255,255,.03);border:1px solid var(--glass-border)}
+.reglas-pago>.bloque.destacado{border-color:rgba(0,232,255,.24);background:rgba(0,232,255,.035)}
+.reglas-pago>.bloque h2,.reglas-pago>.bloque h3{font-family:var(--font-clean,Inter,sans-serif);font-size:1.03rem;line-height:1.35;letter-spacing:0;line-height:1.35;color:#fff}
+.reglas-pago>.bloque.respuestas-pagos h3{font-size:.94rem}
+.reglas-pago>.bloque p,.reglas-pago>.bloque li{font-size:.85rem;line-height:1.55;opacity:1;color:#cbd2dc;text-align:left}
+.reglas-pago>.bloque p{margin-bottom:10px}
+.reglas-pago>.bloque p:last-child{margin-bottom:0}
+.reglas-pago>.bloque .buena{color:var(--accent-blue)}
+.reglas-pago>.bloque .revision{font-size:.78rem;color:#bfcada;opacity:1}
+.reglas-pago>.bloque a{color:var(--accent-blue);text-underline-offset:3px}
+.reglas-pago>.bloque li::marker{color:var(--accent-blue)}
+@media(max-width:480px){.pagos-gancho{margin-bottom:18px}.reglas-pago{gap:10px;margin-top:24px}.reglas-pago>.bloque{padding:14px 15px}.reglas-pago>.bloque h2,.reglas-pago>.bloque h3{font-size:1rem}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -649,6 +668,7 @@
 
             <nav aria-label="Ruta de pagos" style="margin:8px 0 18px;font-size:.85rem;display:flex;gap:12px;flex-wrap:wrap;color:var(--silver)"><a href="/pagos/" style="color:var(--accent-blue)">Pagos</a><span aria-hidden="true">/</span><span>Pagos mensuales</span><a href="/pagos/semanal/" style="margin-left:auto;color:var(--accent-blue)">Ver pagos semanales</a></nav>
             <header class="pagos-gancho">
+                <span class="pay-context">Remuneración BIGO LIVE · Mensual</span>
                 <h1>¿Cuánto se gana en Bigo&nbsp;Live?</h1>
                 <p>
                     En Bigo Live puedes generar ingresos por los regalos virtuales que recibes al transmitir.
