@@ -378,11 +378,11 @@
                 </div>
             </div>
 
-            <div class="video-item" onclick="changeVideo('JcRjAZGhqOg', 'Cómo hacer tu primera transmisión en BIGO LIVE', 'v', true)">
+            <div class="video-item" role="button" tabindex="0" onclick="startSuitsVideo2()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startSuitsVideo2();}">
                 <i class="fas fa-video"></i>
                 <div>
                     <span>Cómo hacer tu primera transmisión en BIGO LIVE</span>
-                    <small>Configura tu portada, modera el chat y revisa tus estadísticas.</small>
+                    <small>Tutorial original de Suits Academia: prepara tu live, interactúa y utiliza las herramientas de transmisión.</small>
                 </div>
             </div>
         </div>
@@ -520,14 +520,38 @@
             changeVideo('mqyEF-RZal0', 'Cómo ganar dinero en BIGO LIVE | Guía para principiantes', 'v', true);
         }
 
-        function changeVideo(source, title, orientation, isYouTube) {
+        // Completar con el ID de YouTube de la versión final aprobada de Suits Academia.
+        const SUITS_VIDEO_2_YOUTUBE_ID = 'wWPl-E7o8IE';
+
+        function startSuitsVideo2() {
+            const title = 'Cómo hacer tu primera transmisión en BIGO LIVE';
+            const detail = 'Tutorial original de Suits Academia: configura tu transmisión, interactúa con tu audiencia, recibe regalos, modera tu sala y revisa el resumen de tu live.';
+            if (/^[A-Za-z0-9_-]{11}$/.test(SUITS_VIDEO_2_YOUTUBE_ID)) {
+                changeVideo(SUITS_VIDEO_2_YOUTUBE_ID, title, 'v', true, detail);
+                return;
+            }
+            const frame = document.getElementById('video-frame');
+            frame.className = 'video-frame ratio-vertical';
+            const pending = document.createElement('div');
+            pending.style.cssText = 'height:100%;display:grid;place-items:center;padding:24px;text-align:center;color:var(--silver);background:#0a0e17';
+            pending.textContent = 'El nuevo tutorial de Suits Academia estará disponible pronto.';
+            frame.replaceChildren(pending);
+            document.getElementById('video-title').textContent = title;
+            const description = document.getElementById('video-description');
+            description.textContent = detail;
+            description.hidden = false;
+            document.getElementById('video-direct').hidden = true;
+        }
+
+        function changeVideo(source, title, orientation, isYouTube, descriptionText = '') {
             const frame = document.getElementById('video-frame');
             const titleElement = document.getElementById('video-title');
             const description = document.getElementById('video-description');
             const direct = document.getElementById('video-direct');
             frame.className = 'video-frame ' + (orientation === 'v' ? 'ratio-vertical' : 'ratio-horizontal');
             titleElement.textContent = title;
-            description.hidden = source !== 'mqyEF-RZal0';
+            description.textContent = descriptionText || (source === 'mqyEF-RZal0' ? 'Aprende cómo funcionan las semillas, las horas válidas y la remuneración mensual.' : '');
+            description.hidden = !description.textContent;
             direct.hidden = !isYouTube;
             if (isYouTube) {
                 const player = document.createElement('iframe');
