@@ -362,7 +362,7 @@
                 </div>
             </div>
 
-            <div class="video-item" onclick="changeVideo('5qklulnr12c', 'Cómo te paga BIGO LIVE', 'v', true)">
+            <div class="video-item" role="button" tabindex="0" onclick="startSuitsVideo3()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startSuitsVideo3();}">
                 <i class="fas fa-play-circle"></i>
                 <div>
                     <span>Cómo te paga BIGO LIVE</span>
@@ -522,6 +522,16 @@
 
         // Completar con el ID de YouTube de la versión final aprobada de Suits Academia.
         const SUITS_VIDEO_2_YOUTUBE_ID = 'wWPl-E7o8IE';
+
+        // Video 3: cuando esté publicado, sustituir el valor vacío por su ID de YouTube.
+        // Mientras tanto se mantiene el tutorial anterior sin romper el reproductor.
+        const SUITS_VIDEO_3_YOUTUBE_ID = '';
+        function startSuitsVideo3() {
+            const title = 'Cómo te paga BIGO LIVE';
+            const detail = 'Descubre cómo se suman el valor de tus regalos y la remuneración adicional por cumplir las metas y horas válidas.';
+            const source = /^[A-Za-z0-9_-]{11}$/.test(SUITS_VIDEO_3_YOUTUBE_ID) ? SUITS_VIDEO_3_YOUTUBE_ID : '5qklulnr12c';
+            changeVideo(source, title, 'v', true, detail);
+        }
 
         function startSuitsVideo2() {
             const title = 'Cómo hacer tu primera transmisión en BIGO LIVE';
