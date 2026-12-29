@@ -378,6 +378,14 @@
                 </div>
             </div>
 
+            <div class="video-item" role="button" tabindex="0" onclick="startSuitsWelcomeVideo()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startSuitsWelcomeVideo();}">
+                <i class="fas fa-user-plus" aria-hidden="true"></i>
+                <div>
+                    <span>Cómo ingresar a Suits Agency y ser emisor oficial en BIGO LIVE</span>
+                    <small>Descarga la aplicación, crea tu cuenta, encuentra tu ID y acepta la invitación de la agencia.</small>
+                </div>
+            </div>
+
             <div class="video-item" role="button" tabindex="0" onclick="startSuitsVideo2()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();startSuitsVideo2();}">
                 <i class="fas fa-video"></i>
                 <div>
@@ -530,6 +538,10 @@
             const detail = 'Descubre cómo se suman el valor de tus regalos y la remuneración adicional por cumplir las metas y horas válidas.';
             const source = /^[A-Za-z0-9_-]{11}$/.test(SUITS_VIDEO_3_YOUTUBE_ID) ? SUITS_VIDEO_3_YOUTUBE_ID : '5qklulnr12c';
             changeVideo(source, title, 'v', true, detail);
+        }
+
+        function startSuitsWelcomeVideo() {
+            changeVideo('XAFncCnnoF0', 'Cómo ingresar a Suits Agency y ser emisor oficial en BIGO LIVE | Paso a paso', 'v', true, 'Tutorial original de Suits Academia: descarga BIGO LIVE, crea tu cuenta, encuentra y copia tu ID y acepta la invitación de Suits Agency.');
         }
 
         function startSuitsVideo2() {
