@@ -680,6 +680,21 @@
   ]
 }
 </script>
+<style>
+header.suits-cycle{text-align:center;margin:1.5rem auto 2rem;max-width:44rem}
+header.suits-cycle h1{margin:0;color:white;font-family:var(--font-display,'Bebas Neue',sans-serif);font-size:clamp(1.85rem,9vw,3.8rem);line-height:1.09;letter-spacing:.025em;text-transform:uppercase}
+.suits-cycle h1 span,.suits-cycle .cycle-range{color:var(--accent-blue,#00e5ff)}
+.suits-cycle .cycle-range{display:flex;justify-content:center;align-items:center;gap:.5rem;margin:1.15rem 0;font-size:clamp(.93rem,4vw,1.1rem);font-weight:700;text-wrap:balance}
+
+.pagos-nuevo .tabla-oficial .table-wrapper{
+  position:relative;isolation:isolate;height:auto;max-height:none;
+  box-shadow:0 4px 12px rgba(0,0,0,.28);
+}
+.pagos-nuevo .tabla-oficial .table-wrapper + .niveles-nota{
+  position:relative;clear:both;margin-top:0;padding-top:24px;
+}
+header.suits-cycle p{margin:0 auto;font-size:1rem;line-height:1.55;color:#cccbd2;text-wrap:pretty}
+</style>
 </head>
 <body>
     <div class="overlay-bg" id="overlay"></div>
@@ -711,13 +726,17 @@
 
 
     <main class="container pagos-nuevo"><nav class="pay-crumb" aria-label="Ruta de pagos"><a href="/pagos/">Pagos</a><span aria-hidden="true">/</span><span>Pagos semanales</span><a href="/pagos/mensual/" style="margin-left:auto">Ver pagos mensuales</a></nav>
-<header class="pay-hero"><span class="pay-eyebrow">Remuneración BIGO LIVE · Semanal</span><h1>Pagos semanales de BIGO LIVE</h1><p>En esta modalidad, los emisores oficiales pueden recibir una remuneración adicional por las metas de semillas y las horas válidas de cada semana, si cumplen las condiciones del programa.</p></header>
+<header class="pay-hero suits-cycle">
+    <h1>Pagos <span>semanales</span><br>de BIGO LIVE</h1>
+    <div class="cycle-range"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i>De lunes a domingo</div>
+    <p>Descubre cuánto puedes ganar como emisor oficial según las semillas y las horas válidas que acumules durante la semana.</p>
+</header>
 <div class="week-kpis" aria-label="Resumen semanal"><div><strong>9 horas</strong><span>100 % de remuneración</span></div><div><strong>1.000</strong><span>Semillas, meta mínima</span></div><div><strong>Miércoles</strong><span>Acreditación siguiente</span></div></div>
 <div class="aparato" id="calculadora">
 
                 <div class="ap-cab">
-                    <h2><i class="fa-solid fa-calculator"></i> Calculadora de Remuneración Semanal</h2>
-                    <p class="calc-sub">Carga tus semillas y horas válidas verificadas de la semana.</p>
+                    <h2><i class="fa-solid fa-calculator"></i> Calculadora semanal</h2>
+                    <p class="calc-sub">Ingresa tus horas válidas y hasta 100.000 semillas de la semana.</p>
                 </div>
 
                 <div class="visor">
@@ -729,7 +748,7 @@
                         <span class="et">Horas válidas</span>
                         <span class="vl" id="verHoras">0</span>
                     </button>
-                    <p class="tope" id="avisoTope"></p>
+                    <p class="tope" id="avisoTope" role="status"></p>
                 </div>
 
                 <!-- El script principal sigue leyendo estos campos -->
@@ -819,15 +838,15 @@
  <p class="niveles-nota">Con 9 horas válidas o más y una meta alcanzada, corresponde el 100 %. Con actividad válida inferior a 9 horas corresponde el 50 %. La tabla muestra el total de referencia al 100 %.</p>
  <p class="niveles-nota">El monedero real depende de las semillas recibidas. Si acumulas más de 100.000 semillas en una semana, consulta la condición aplicable con tu agente.</p></section>
 <section class="pay-panel weekly-info" id="requisitos-remuneracion"><h2>¿Cómo se contabilizan las horas y cuándo se acredita?</h2><ul><li>La semana va de lunes a domingo.</li><li>El mínimo de actividad válida es de 30 minutos por día y el máximo contabilizado es de 3 horas al día.</li><li>Si alcanzas una meta de semillas y completas 9 horas válidas o más, recibes el 100 % de la remuneración correspondiente. Con actividad válida inferior a 9 horas, corresponde el 50 %.</li><li>La remuneración adicional de la semana se acredita el miércoles siguiente, una vez validados los resultados.</li></ul><p class="pay-note">Las semillas recibidas en tus transmisiones forman parte de tu monedero. No confundas el saldo disponible con la meta de semillas de la semana.</p></section>
-<section class="pay-panel weekly-info"><h2>¿Quién puede elegir esta modalidad?</h2><p>Los pagos semanales están disponibles para emisores que hayan firmado durante los últimos seis meses. Si estás empezando con nuestra agencia, puedes solicitar esta opción al registrarte. Si ya eres emisor oficial, consulta con tu agente para verificar si puedes elegirla.</p></section>
+<section class="pay-panel weekly-info"><h2>¿Quién puede elegir esta modalidad?</h2><p>Si estás empezando con nuestra agencia, puedes solicitar esta opción al registrarte. Si ya eres emisor oficial, consulta con tu agente para verificar si puedes elegirla.</p></section>
 <section class="pay-panel weekly-info weekly-changes"><h2>¿Cómo cambiar de modalidad?</h2><ul><li><strong>De semanal a mensual:</strong> solicita el cambio a tu agente hasta el día 20 del mes. Las solicitudes posteriores no se aplican al mes siguiente.</li><li><strong>De mensual a semanal:</strong> si finalizas tu contrato durante el mes para cambiar a semanal, pierdes la remuneración extra mensual de ese mes. Consulta a tu agente antes de finalizar el contrato.</li><li><strong>Al alcanzar 250.000 semillas:</strong> los emisores semanales que alcancen 250.000 semillas o más durante un mes calendario completo deben pasar a la modalidad mensual el mes siguiente.</li></ul><div class="pay-linklist"><a href="/registro/">Conoce el proceso de registro</a><a href="/soporte/">Centro de soporte</a><a href="/pagos/">Comparar ambas modalidades</a></div></section></main><script>
 (function(){
 const levels=[[1000,550],[2000,1100],[4500,2500],[8000,4400],[13000,7200],[20000,10500],[32000,16900],[45000,23800],[60000,31800],[100000,53600]];
 function estimate(s,h){
  if(!Number.isSafeInteger(s)||s<0||!Number.isFinite(h)||h<0||h>21)return {error:'Introduce semillas enteras y horas válidas de 0 a 21.'};
+ if(s>TOPE_SEMILLAS)return {error:'Máximo de la calculadora semanal: 100.000 semillas.'};
  const wallet=s/210;
  if(h<0.5)return {wallet,unknown:true,msg:'No se puede estimar la remuneración con menos de 30 minutos válidos. Consulta a tu agente.'};
- if(s>100000)return {wallet,unknown:true,msg:'Este importe supera las metas de la tabla publicada. Consulta a tu agente antes de estimar la remuneración.'};
  const tier=levels.filter(row=>s>=row[0]).pop();
  if(!tier)return {wallet,extra:0,total:wallet,msg:'No alcanzaste la meta mínima de 1.000 semillas. El valor de monedero se muestra por separado.'};
  const factor=h>=9?1:0.5, extra=tier[1]/100*factor;
@@ -899,7 +918,7 @@ const currencyNames = {
         });
 
         
-const TOPE_HORAS=21, TOPE_SEMILLAS=15000000;
+const TOPE_HORAS=21, TOPE_SEMILLAS=levels[levels.length-1][0];
 const entrada={semillas:'',horas:'',campo:'semillas'};
 const el=id=>document.getElementById(id);
 const verSemillas=el('verSemillas'),verHoras=el('verHoras'),campoSem=el('campoSemillas'),campoHor=el('campoHoras'),avisoTope=el('avisoTope'),inputSem=el('calcSemillas'),inputHor=el('calcHoras');
@@ -916,7 +935,7 @@ function agregar(n){
  let propuesto=(entrada[entrada.campo]+n).replace(/^0+(?=\d)/,'');
  if(entrada.campo==='horas'&&propuesto.includes('.')&&propuesto.split('.')[1].length>2){avisar('Usa hasta dos decimales para las horas.');return;}
  const valor=Number(propuesto||'0'),tope=entrada.campo==='horas'?TOPE_HORAS:TOPE_SEMILLAS;
- if(valor>tope){avisar(entrada.campo==='horas'?'Máximo 21 horas válidas por semana.':'Límite de entrada de la calculadora. Consulta a tu agente.');return;}
+ if(valor>tope){avisar(entrada.campo==='horas'?'Máximo 21 horas válidas por semana.':'Máximo de la calculadora semanal: 100.000 semillas.');return;}
  entrada[entrada.campo]=propuesto;
 }
 function decimal(){if(entrada.campo!=='horas'){avisar('Selecciona horas válidas para introducir decimales.');return;}if(!entrada.horas.includes('.'))entrada.horas=(entrada.horas||'0')+'.';}

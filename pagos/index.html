@@ -82,6 +82,27 @@
   ]
 }
 </script>
+<style>
+.pay-grid .monthly {
+  border-color:var(--accent-blue);
+  background:linear-gradient(145deg,#04232b,#0a0e17 58%);
+}
+.pay-rec {
+  color:var(--accent-blue);font-size:.9rem;line-height:1.45;
+  font-weight:700;margin-bottom:1rem;
+}
+.pay-grid .monthly .pay-cta {background:var(--accent-blue);color:#041317}
+.pay-grid .weekly {border-color:rgba(255,255,255,.2)}
+.pay-grid .pay-card h2,.pay-grid .pay-kpi,.pay-grid .pay-card p,.pay-grid .pay-rec {text-align:center}
+.pay-grid .pay-card li {font-size:.94rem}
+.pay-grid .pay-card .pay-cta {box-sizing:border-box;font-size:.94rem}
+@media(max-width:640px){
+ .pay-grid{grid-template-columns:1fr;gap:20px}
+ .pay-grid .pay-card{padding:20px 18px}
+ .pay-grid .pay-card h2{font-size:1.85rem;margin-bottom:1rem}
+ .pay-grid .pay-card ul{margin-bottom:1.5rem}
+}
+</style>
 </head>
 <body>
     <div class="overlay-bg" id="overlay"></div>
@@ -114,8 +135,8 @@
 
     <main class="container pagos-nuevo"><header class="pay-hero"><span class="pay-eyebrow">Remuneración BIGO LIVE · Suits Agency</span><h1>Tabla de pagos de BIGO LIVE semanal y mensual</h1><p>Compara las metas de horas y semillas para emisores oficiales. Elige una modalidad para ver su tabla de pagos y usar la calculadora de remuneración extra.</p></header>
 <section class="pay-grid" aria-label="Comparar modalidades de remuneración">
-<article class="pay-card weekly"><h2><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h2><div class="pay-kpi">9 HORAS</div><p>Para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 1.000 semillas por semana</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 3 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Lunes a domingo; acreditación el miércoles siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Sin restricción por soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/semanal/">Ver tabla semanal <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
-<article class="pay-card"><h2><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h2><div class="pay-kpi">44 HORAS</div><p>Para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 2.000 semillas por mes</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 2 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Mes calendario; acreditación alrededor del día 5 siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Condiciones de soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/mensual/">Ver tabla mensual <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
+<article class="pay-card monthly"><div class="pay-rec">Recomendada para empezar</div><h2><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h2><div class="pay-kpi">44 HORAS</div><p>Para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 2.000 semillas por mes</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 2 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Mes calendario; acreditación alrededor del día 5 siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Condiciones de soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/mensual/">Ver tabla mensual <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
+<article class="pay-card weekly"><h2><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h2><ul><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>9 horas válidas por semana para recibir el 100 % de la remuneración de la meta alcanzada</span></li><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 1.000 semillas por semana</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 3 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Lunes a domingo; acreditación el miércoles siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Sin restricción por soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/semanal/">Ver tabla semanal <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
 </section>
 <section class="pay-panel"><h2>¿Qué opción me conviene?</h2><p><strong>Si estás empezando en BIGO LIVE, nuestra agencia te recomienda comenzar con los pagos mensuales.</strong> Es normal que durante tus primeras transmisiones todavía no recibas suficientes regalos. Esta modalidad te permite acumular semillas durante el mes mientras aprendes a desenvolverte frente a la cámara y construyes tu audiencia.</p><p>Además, durante tu primer mes la remuneración correspondiente a la meta alcanzada es proporcional a las horas válidas de transmisión. Cuando hayas adquirido experiencia y acumules semillas con mayor regularidad, podrás evaluar con tu agente si los pagos semanales se adaptan mejor a ti.</p></section>
 <section class="pay-panel cross-support" id="soporte-cruzado" aria-labelledby="cross-support-heading"><span class="pay-eyebrow">Entiende tus semillas</span><h2 id="cross-support-heading">¿Qué es el soporte cruzado?</h2><p>Es recibir semillas de otros emisores oficiales de Latinoamérica (LATAM). No se consideran soporte cruzado las semillas recibidas de agentes ni de emisores oficiales de la región de Estados Unidos y Canadá.</p><div class="cross-grid"><div class="cross-option cross-weekly"><h3><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h3><p>Sin restricción por soporte cruzado ni por origen de las semillas.</p></div><div class="cross-option cross-monthly"><h3><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h3><p>Si más del 50 % de las semillas proviene del soporte cruzado, no corresponde la remuneración extra de ese mes.</p></div></div><p class="pay-note">Esta condición afecta la remuneración adicional por metas, no las semillas recibidas en tu monedero.</p></section>
