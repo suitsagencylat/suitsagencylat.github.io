@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro Bigo Live: cómo ser emisor oficial | Suits Agency</title>
 
-    <meta name="description" content="Regístrate gratis como emisor de Bigo Live con Suits Agency en Latinoamérica. Crea tu cuenta o, si ya tienes una, abre la invitación oficial directamente.">
+    <meta name="description" content="Postula gratis a Suits Agency. Conoce los requisitos a partir de los 18 años, cómo compartir tu ID de BIGO por WhatsApp y cómo aceptar la invitación en la app.">
     <link rel="canonical" href="https://suitsagency.lat/registro/">
 
     <!-- Open Graph (WhatsApp, Instagram, Facebook) -->
     <meta property="og:title" content="Registro Bigo Live: cómo ser emisor oficial | Suits Agency">
-    <meta property="og:description" content="Regístrate gratis como emisor de Bigo Live con Suits Agency en Latinoamérica. Crea tu cuenta o, si ya tienes una, abre la invitación oficial directamente.">
+    <meta property="og:description" content="Postula gratis a Suits Agency. Conoce los requisitos a partir de los 18 años, cómo compartir tu ID de BIGO por WhatsApp y cómo aceptar la invitación en la app.">
     <meta property="og:image" content="https://suitsagency.lat/og-image.png">
     <meta property="og:url" content="https://suitsagency.lat/registro/">
     <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Registro Bigo Live: cómo ser emisor oficial | Suits Agency">
-    <meta name="twitter:description" content="Regístrate gratis como emisor de Bigo Live con Suits Agency en Latinoamérica. Crea tu cuenta o, si ya tienes una, abre la invitación oficial directamente.">
+    <meta name="twitter:description" content="Postula gratis a Suits Agency. Conoce los requisitos a partir de los 18 años, cómo compartir tu ID de BIGO por WhatsApp y cómo aceptar la invitación en la app.">
     <meta name="twitter:image" content="https://suitsagency.lat/og-image.png">
 
     <!-- Favicon -->
@@ -34,124 +34,165 @@
     <link rel="stylesheet" href="https://suitsagency.lat/styles.css">
 
     <style>
-        /* Estilos específicos de esta página (Registro) */
-        .container { --ancho: 500px; }
-
-        header.content-title { text-align: center; margin-bottom: 30px; }
-        header.content-title h1 {
-            font-size: 1.8rem;
-            background: linear-gradient(to bottom, #ffffff, var(--gris-texto));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            text-transform: uppercase;
-            margin: 0;
-        }
-
-        .registro-acceso {
-            font-size: 0.95rem;
-            line-height: 1.6;
-            margin: 14px 0 0;
-            color: var(--gris-texto);
-        }
-        .registro-acceso a {
-            color: var(--accent-blue);
-            font-weight: 600;
-            text-decoration: underline;
-            text-underline-offset: 3px;
-        }
-        .registro-acceso a:focus-visible {
-            outline: 2px solid var(--accent-blue);
-            outline-offset: 3px;
-        }
-
-        .step-card {
-            background: rgba(15, 15, 15, 0.8);
-            backdrop-filter: blur(15px);
-            border: 1px solid var(--glass-border);
-            border-radius: 15px;
-            padding: 20px;
-            margin-bottom: 20px;
-        }
-
-        .step-number {
-            background: var(--accent-blue);
-            color: #000;
-            width: 30px; height: 30px;
-            border-radius: 50%;
-            display: flex; justify-content: center; align-items: center;
-            font-weight: bold; margin-bottom: 10px;
-        }
-
-        .step-card h2 { margin: 10px 0; font-size: 1.1rem; }
-        .step-card p { font-size: 0.85rem; color: var(--silver); line-height: 1.4; }
-
-        .action-btn {
-            width: 100%;
-            padding: 12px;
-            text-align: center;
-            border-radius: 8px;
-            text-decoration: none;
-            font-size: 0.8rem;
-            font-weight: bold;
-            display: flex; justify-content: center; align-items: center;
-            gap: 8px;
-            transition: 0.3s;
-            box-sizing: border-box;
-        }
-
-        .btn-store { background: rgba(255, 255, 255, 0.1); color: white; border: 1px solid var(--glass-border); margin-bottom: 10px; }
-        /* Cinta de etapa. Agrupa los pasos por quien actua: primero el
-           emisor, despues Bigo, y al final la verificacion dentro de la
-           app. Sin esta division los seis pasos se leen como una sola
-           lista y el emisor no sabe cuando le toca esperar. */
-        .etapa-cinta {
-            display: flex; align-items: center; gap: 9px;
-            font-family: 'Roboto Mono', monospace; font-size: .62rem;
-            letter-spacing: .16em; text-transform: uppercase;
-            color: var(--accent-blue); margin: 30px 0 14px;
-        }
-        .etapa-cinta::after { content: ""; flex: 1; height: 1px; background: rgba(0, 232, 255, .28); }
-        .etapa-cinta.violeta { color: #c07bff; }
-        .etapa-cinta.violeta::after { background: rgba(158, 0, 255, .32); }
-        .etapa-sub { font-size: .8rem; color: #9a9a9a; margin: -8px 0 14px; }
-
-        /* Dato al margen: no es un paso, es una aclaracion. */
-        .paso-nota {
-            border-left: 2px solid rgba(0, 232, 255, .4);
-            padding-left: 12px; margin-top: 12px;
-            font-size: .8rem; color: #9a9a9a; line-height: 1.55;
-        }
-        .paso-nota.violeta { border-left-color: rgba(158, 0, 255, .5); }
-
-        /* Pasos donde el emisor no hace nada: el numero va hueco. */
-        .step-number.hueco {
-            background: transparent; border: 1px solid rgba(255, 255, 255, .22);
-            color: #9a9a9a; font-weight: 500;
-        }
-        .step-number.violeta { background: var(--accent-violet); color: #fff; }
-        .clave { color: var(--accent-blue); font-weight: 600; }
-        .clave.violeta { color: #c07bff; }
-
-        .btn-whatsapp { background: #25d366; color: white; }
-        .btn-bigo { background: var(--accent-blue); color: #000; }
-
-        .action-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+.guide {
+    --cyan: var(--accent-blue);
+    --muted: #c6c6d1;
+    --rule: 1px solid rgba(222,227,245,.18);
+    max-width: 780px;
+    margin: 0 auto;
+    padding: clamp(32px,5vw,68px) clamp(18px,5vw,46px) 0;
+    line-height: 1.65;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+}
+.guide *, .guide *::before, .guide *::after { box-sizing: border-box }
+.guide [id] { scroll-margin-top: 86px }
+.guide :is(h1,h2,h3,p) { margin: 0 0 1rem }
+.guide :is(h1,h2,h3,strong,b) { color: white }
+.guide h1 {
+    font-family: var(--font-display), sans-serif;
+    font-weight: 700;
+    font-size: clamp(2rem,5.4vw,3.65rem);
+    line-height: 1.08;
+    letter-spacing: .005em;
+    text-wrap: balance;
+}
+.guide h1 span, .guide a { color: var(--cyan) }
+.guide :is(h2,h3) { font-size: clamp(1.3rem,3vw,1.6rem); line-height: 1.25; text-wrap: balance; letter-spacing: -.025em }
+.guide h3 { font-size: 1.1rem; margin-top: 1.6rem }
+.guide section { margin-top: 2.6rem }
+.guide a { text-underline-offset: .23em }
+.guide :focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px }
+.guide .contact {
+    display: inline-flex; justify-content: center; align-items: center; gap: .55rem;
+    border-radius: 12px; padding: 14px 22px;
+    text-decoration: none; font-weight: 700; line-height: 1.4;
+    background: var(--cyan); color: #051215; margin: 6px 0;
+}
+.contact i { font-size: 1.4rem }
+.guide .contact:hover { background: #8bf7ff }
+.guide .links { display: flex; flex-wrap: wrap; gap: 10px }
+.guide .links a {
+    padding: .65rem 1rem; border-radius: 10px; border: var(--rule);
+    font-size: .94rem; font-weight: 600; text-decoration: none; background: #0d1013;
+}
+.guide .links a:hover { border-color: var(--cyan) }
+.guide summary {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    list-style: none; cursor: pointer; color: white; padding: 1.15rem 0;
+    font-size: 1.03rem; font-weight: 600; line-height: 1.5;
+}
+.guide summary::-webkit-details-marker { display: none }
+.guide summary::after {
+    content: ""; flex: none; width: 11px; height: 11px;
+    border: solid var(--cyan); border-width: 0 2px 2px 0; transform: translate(-4px,-3px) rotate(45deg);
+}
+.guide details[open] > summary::after { transform: translate(-4px,3px) rotate(225deg) }
+.guide details[open] > summary, .guide summary:hover { color: var(--cyan) }
+.guide .question { border-bottom: var(--rule) }
+.guide .answer { padding: 0 1rem .45rem 0 }
+.timeline { list-style: none; padding: 0; margin: 1.3rem 0; counter-reset: paso }
+.timeline li { position: relative; padding: 0 0 1.4rem 46px; counter-increment: paso }
+.timeline li::before {
+    content: counter(paso); position: absolute; left: 0; top: -2px; width: 31px; height: 31px;
+    display: grid; place-items: center; background: #062128; border-radius: 50%;
+    font-weight: 600; color: var(--cyan); border: 1px solid #17616a;
+}
+.timeline li:not(:last-child)::after { content: ""; position: absolute; left: 15px; top: 32px; bottom: 5px; border-left: 1px solid #235159 }
+.timeline li:last-child { padding-bottom: 0 }
+.guide .security { border-left: 3px solid var(--violeta-claro); padding-left: 1.1rem }
+.guide .security h2 { color: var(--violeta-claro) }
+.guide .last { text-align: center; padding: 2.5rem 0 1rem; border-top: var(--rule) }
+.guide .last h2 { margin-bottom: .6rem }
+@media (max-width: 540px) {
+    .guide .contact { width: 100%; padding-inline: 12px }
+    .guide .links { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem }
+    .guide .links a { padding-inline: 4px; text-align: center; font-size: .9rem }
+    .guide .answer { padding-right: 0 }
+}
+.registration .small { font-size: .94rem; margin: .65rem 0 }
+.registration .alt { display: inline-block; padding: 6px 0 }
+.registration .benefits { padding-left: 1.15rem }
+.registration li::marker { color: var(--cyan) }
+.registration ul li + li { margin-top: .7rem }
+.registration .requirements {
+    padding: clamp(16px,3vw,28px); border-radius: 16px;
+    border: 1px solid #1a5259; background: linear-gradient(120deg,#082025e8,#0a0a10ee);
+}
+.requirements ul { margin: 0; padding-left: 1.2rem }
+.registration .form-card { background: #0e0e12; margin-top: 24px; padding: clamp(16px,3vw,28px); min-width: 0 }
+.registration .form-card h2 { font-size: 1.24rem }
+.registration .form-sub, .registration .form-field label { color: var(--muted); opacity: 1; font-size: .94rem }
+.registration .form-legal { color: #b9bbc7; font-size: .88rem; margin: 1rem 0 0 }
+.registration .form-field, .registration .form-row { min-width: 0 }
+.registration .form-field :is(input,select) { min-width: 0; font-size: 1rem }
+.registration .form-field input::placeholder { color: #a0a4b2 }
+.registration .form-row { display: block }
+.age-check { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px }
+.age-check legend { color: var(--muted); padding: 0; margin-bottom: 8px; font-size: .94rem; font-weight: 600 }
+.age-check label { display: flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; border-radius: 10px; border: 1px solid #54545f; cursor: pointer; color: white }
+.age-check input { margin: 0; width: 18px; height: 18px; accent-color: var(--cyan) }
+.age-check label:has(:checked) { background: #062128; border-color: var(--cyan); color: var(--cyan) }
+@media (min-width: 960px) {
+    .registration {
+        max-width: 1190px; display: grid; column-gap: 5%;
+        grid-template-columns: minmax(0,1.35fr) minmax(356px,1fr);
+        grid-template-rows: auto 1fr;
+    }
+    .registration article { grid-column: 1 }
+    .registration .form-card { grid-column: 2; grid-row: 1/3; align-self: start; margin: 0 }
+    .registration .alt { display: none }
+}
     </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
+  "@type": "FAQPage",
   "@id": "https://suitsagency.lat/registro/#webpage",
   "url": "https://suitsagency.lat/registro/",
   "name": "Cómo ser emisor oficial de Bigo Live",
-  "description": "Regístrate gratis como emisor de Bigo Live con Suits Agency en Latinoamérica. Crea tu cuenta o, si ya tienes una, abre la invitación oficial directamente.",
+  "description": "Postula gratis a Suits Agency. Conoce los requisitos a partir de los 18 años, cómo compartir tu ID de BIGO por WhatsApp y cómo aceptar la invitación en la app.",
   "inLanguage": "es",
   "isPartOf": {
     "@id": "https://suitsagency.lat/#website"
   },
   "publisher": {
     "@id": "https://suitsagency.lat/#organization"
-  }
+  },
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Necesito tener seguidores o experiencia previa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No es necesario. Puedes empezar desde cero. En Suits Agency te acompañamos desde tu primera transmisión con una capacitación básica previa y recursos prácticos en nuestra academia virtual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo se gana dinero en BIGO LIVE?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Por dos vías paralelas: los regalos de los espectadores se convierten en semillas en tu monedero (210 semillas = 1 USD) y, como emisor oficial, puedes recibir una remuneración extra de BIGO LIVE al cumplir las metas de semillas y horas válidas de tu modalidad. Puedes consultar los detalles y calculadoras en /pagos/."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuánto tarda BIGO LIVE en aprobar mi solicitud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Después de aceptar la invitación en Chats, avísanos por WhatsApp para que presentemos tu solicitud. La aprobación depende de BIGO LIVE y puede demorar de uno a tres días hábiles; la aplicación te notificará automáticamente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo dejar de transmitir en BIGO LIVE en cualquier momento?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Puedes dejar de transmitir cuando quieras, sin multas ni penalizaciones por inactividad. Si ya acumulaste metas y horas en un ciclo activo, la aplicación mantendrá tu contrato hasta finalizar dicho período.\nTus semillas permanecerán en tu monedero, incluso si tu contrato se cancela por inactividad."
+      }
+    }
+  ]
 }
 </script>
 </head>
@@ -182,85 +223,74 @@
 
 <script src="https://suitsagency.lat/include.js" defer></script>
 <script src="https://suitsagency.lat/tracking.js" defer></script>
-
-
-    <div class="main-content">
-        <div class="container">
-            
-            <header class="content-title">
-                <h1>Cómo ser emisor de Bigo Live</h1>
-                <p class="registro-acceso">La postulación a Suits Agency es gratuita. ¿Ya tienes una cuenta en Bigo Live? <a href="/invitacion/">Abre la invitación oficial</a>.</p>
-                <p class="registro-acceso">Antes de postularte, consulta nuestra guía sobre <a href="/como-ser-emisor-oficial-bigo-live/">cómo ser emisor oficial de BIGO LIVE y elegir una agencia</a>.</p>
-            </header>
-
-            <div class="etapa-cinta">Etapa 1 · lo que haces tú</div>
-
-            <div class="step-card">
-                <div class="step-number">1</div>
-                <h2>Descarga Bigo Live</h2>
-                <p>Instala Bigo Live en tu celular y crea tu cuenta para poder aceptar la invitación oficial.</p>
-                <div style="margin-top: 15px;">
-                    <a href="https://play.google.com/store/apps/details?id=sg.bigo.live" class="action-btn btn-store"><i class="fab fa-google-play"></i> PlayStore</a>
-                    <a href="https://apps.apple.com/app/bigo-live-live-stream/id1077138249" class="action-btn btn-store"><i class="fab fa-apple"></i> AppStore</a>
-                </div>
-            </div>
-
-            <div class="step-card">
-                <div class="step-number">2</div>
-                <h2>Abre tu invitación</h2>
-                <p>Abre la invitación oficial de Suits Agency en Bigo Live. Si tienes dudas o no puedes abrirla, escríbenos por WhatsApp.</p>
-                <div style="margin-top: 15px;">
-                    <a href="/invitacion/" class="action-btn btn-bigo"><i class="fas fa-user-check" aria-hidden="true"></i> ABRIR INVITACIÓN OFICIAL</a>
-                    <a href="https://wa.me/595982678695" class="action-btn btn-whatsapp"><i class="fab fa-whatsapp"></i> TENGO DUDAS</a>
-                </div>
-            </div>
-
-            <div class="step-card">
-                <div class="step-number">3</div>
-                <h2>Acepta la Invitación</h2>
-                <p>Dentro de Bigo Live, toca «Aceptar invitación». <span class="clave">Tu solicitud entra en revisión.</span></p>
-                <p class="paso-nota">Tus horas y tus semillas ya empiezan a sumar desde tu primera transmisión, incluso durante la revisión. Después se refleja en Live Data.</p>
-            </div>
-
-            <div class="etapa-cinta">Etapa 2 · lo que hace Bigo</div>
-            <p class="etapa-sub">No tienes que hacer nada. Solo esperar.</p>
-
-            <div class="step-card">
-                <div class="step-number hueco">4</div>
-                <h2>Bigo Revisa tu Solicitud</h2>
-                <p>Entre <span class="clave">24 y 72 horas hábiles</span>. Si vives en Latinoamérica, queda aprobada.</p>
-            </div>
-
-            <div class="step-card">
-                <div class="step-number hueco">5</div>
-                <h2>Ya Eres Emisor Oficial</h2>
-                <p>Recibes la notificación de aprobación, la insignia de emisor oficial en tu perfil y la firma con la agencia.</p>
-            </div>
-
-            <div class="etapa-cinta violeta">Etapa 3 · para poder cobrar</div>
-            <p class="etapa-sub">Dentro de la app.</p>
-
-            <div class="step-card">
-                <div class="step-number violeta">6</div>
-                <h2>Verifica tu Identidad</h2>
-                <p>Bigo te va a pedir que confirmes tu identidad y tu edad con tu documento, en un formulario dentro de la app.</p>
-                <p><span class="clave violeta">Sin esta verificación no se pueden hacer retiros.</span></p>
-                <p class="paso-nota violeta">Solo los emisores afiliados a una agencia pueden verificar su identidad. Los datos los leen sistemas automáticos de Bigo: la agencia no tiene acceso a tu documento.</p>
-            </div>
-
-        </div>
-
-            <div class="form-card">
+<main class="guide registration">
+<header class="intro">
+<h1>Únete a <span>Suits Agency</span> y conviértete en emisor oficial de BIGO LIVE</h1>
+<p>Te acompañamos desde tu primera transmisión con capacitación personalizada, información transparente sobre pagos y libertad total para elegir tus horarios. Puedes incorporarte sin necesidad de tener seguidores ni experiencia previa.</p>
+<a class="contact" href="https://wa.me/595982678695?text=%C2%A1Hola%21%20Quiero%20postular%20a%20Suits%20Agency%20para%20ser%20emisor%20oficial%20en%20BIGO%20LIVE." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Postular por WhatsApp</a>
+<p class="small">Atención directa y humana. Solo te pediremos tu ID de BIGO si decides avanzar.</p>
+<a class="alt" href="#contacto">Prefiero que me contacten</a>
+</header>
+<article>
+<section><h2>¿Qué obtienes al unirte a Suits Agency?</h2><ul class="benefits"><li><strong>Acompañamiento desde el día uno</strong>: orientación personalizada antes y después de tu primera transmisión.</li>
+<li><strong>Recursos didácticos</strong>: en Suits Academy encontrarás guías sobre las normas, la seguridad, el uso de la app y cómo interactuar con tu audiencia.</li>
+<li><strong>Transparencia en tus ingresos</strong>: tablas actualizadas y calculadoras propias para entender tus semillas y metas.</li>
+<li><strong>Independencia como creador</strong>: administra tu tiempo y mantén tu presencia en otras plataformas.</li></ul></section>
+<section class="requirements" id="requisitos"><h2>Requisitos para comenzar</h2><ul><li>Tener 18 años cumplidos o más.</li>
+<li>Residir en un país habilitado de Latinoamérica o el Caribe.</li>
+<li>Contar con un teléfono celular y conexión a internet.</li>
+<li>No necesitas seguidores previos ni experiencia transmitiendo.</li>
+<li>La postulación es completamente gratuita.</li></ul></section>
+<section id="pasos"><h2>Pasos para unirte a Suits Agency</h2>
+<ol class="timeline">
+<li><strong>Escríbenos por WhatsApp</strong><br>Resolvemos tus dudas y te orientamos durante todo el proceso de incorporación.</li>
+<li><strong>Descarga BIGO LIVE</strong><br>Instala la aplicación y crea tu cuenta. Si ya tienes una, continúa con el siguiente paso.
+<p class="links"><a href="https://play.google.com/store/apps/details?id=sg.bigo.live">Google Play</a><a href="https://apps.apple.com/app/bigo-live-live-stream/id1077138249">App Store</a></p></li>
+<li><strong>Envíanos tu ID de BIGO</strong><br>• Abre BIGO LIVE y pulsa en «Yo».<br>• Toca tu foto de perfil.<br>• Encontrarás tu ID debajo de tu nombre.<br>Cópialo o envíanos una captura de pantalla por WhatsApp.</li>
+<li><strong>Acepta nuestra invitación</strong><br>Te enviaremos una invitación directamente a tu cuenta de BIGO LIVE.<br>• Ingresa en «Chats».<br>• Abre la conversación de Suits Agency.<br>• Pulsa «Aceptar invitación» y luego «Confirmar».</li>
+<li><strong>Confirma tu incorporación</strong><br>Avísanos por WhatsApp cuando hayas aceptado la invitación para que podamos presentar tu solicitud ante BIGO LIVE.</li>
+<li><strong>Aprobación de BIGO LIVE</strong><br>La aprobación puede demorar de uno a tres días hábiles. La aplicación te notificará automáticamente cuando tu solicitud sea aprobada.</li>
+</ol>
+<p>Consulta nuestra guía sobre <a href="/como-ser-emisor-oficial-bigo-live/">cómo ser emisor oficial de BIGO LIVE y elegir una agencia</a>.</p></section>
+<section id="cat-horarios" class="activity">
+<h2>¿Qué pasa con las horas y semillas que acumules antes de la aprobación?</h2>
+<p><strong>En la modalidad mensual</strong>: una vez que BIGO LIVE aprueba tu solicitud de emisor oficial, reconoce para la meta de ese mes todas las horas válidas y todas las semillas acumuladas desde el día 1 del mes, incluidas las anteriores a aceptar la invitación y las realizadas durante la revisión.</p><p><strong>En la modalidad semanal</strong>: una vez aprobada tu solicitud, BIGO LIVE reconoce para la meta de esa semana todas las horas válidas y todas las semillas acumuladas desde el lunes de esa misma semana, incluyendo la actividad previa y durante la revisión.</p>
+<p><strong>Recuerda</strong>: para que una hora cuente como válida debes transmitir con cámara encendida y participación activa (mínimo 30 minutos diarios; no cuentan transmisiones de audio, avatar, videos pregrabados ni períodos de inactividad).</p>
+<h3>¿Cuándo se actualiza Live Data?</h3>
+<p>La actividad realizada antes de la aprobación durante el ciclo vigente puede tardar <b>hasta 48 horas</b> en reflejarse. A partir de la aprobación, tus horas válidas y semillas se actualizan en tiempo real.</p>
+</section>
+<section class="security" id="cat-reglas"><h2>Seguridad ante todo</h2><p>En Suits Agency nunca te pediremos contraseñas, códigos de verificación ni fotos de tus documentos de identidad por WhatsApp. Para iniciar tu incorporación solo necesitamos tu ID de BIGO. La verificación de identidad necesaria para retirar semillas se realiza únicamente dentro de la aplicación oficial de BIGO LIVE.</p><p>BIGO LIVE comprueba tu edad con tu documento. La agencia no tiene acceso a él.</p></section>
+<section id="faq-list"><h2>Preguntas rápidas antes de postular</h2>
+<details id="seguidores" class="question">
+<summary>¿Necesito tener seguidores o experiencia previa?</summary>
+<div class="answer"><p>No es necesario. Puedes empezar desde cero. En Suits Agency te acompañamos desde tu primera transmisión con una capacitación básica previa y recursos prácticos en nuestra academia virtual.</p></div>
+</details>
+<details id="ingresos" class="question">
+<summary>¿Cómo se gana dinero en BIGO LIVE?</summary>
+<div class="answer"><p>Por dos vías paralelas: los regalos de los espectadores se convierten en semillas en tu monedero (210 semillas = 1 USD) y, como emisor oficial, puedes recibir una remuneración extra de BIGO LIVE al cumplir las metas de semillas y horas válidas de tu modalidad. Puedes consultar los detalles y calculadoras en <a href="/pagos/">/pagos/</a>.</p></div>
+</details>
+<details id="aprobacion" class="question">
+<summary>¿Cuánto tarda BIGO LIVE en aprobar mi solicitud?</summary>
+<div class="answer"><p>Después de aceptar la invitación en Chats, avísanos por WhatsApp para que presentemos tu solicitud. La aprobación depende de BIGO LIVE y puede demorar de uno a tres días hábiles; la aplicación te notificará automáticamente.</p></div>
+</details>
+<details id="permanencia" class="question">
+<summary>¿Puedo dejar de transmitir en BIGO LIVE en cualquier momento?</summary>
+<div class="answer"><p>Sí. Puedes dejar de transmitir cuando quieras, sin multas ni penalizaciones por inactividad. Si ya acumulaste metas y horas en un ciclo activo, la aplicación mantendrá tu contrato hasta finalizar dicho período.</p>
+<p>Tus semillas permanecerán en tu monedero, incluso si tu contrato se cancela por inactividad.</p></div>
+</details>
+</section>
+<section class="last"><h2>¿Listo para dar tu primer paso en BIGO LIVE?</h2><p>Escríbenos por WhatsApp, coméntanos si ya tienes cuenta y resolvemos todas tus dudas sin compromiso.</p>
+<a class="contact" href="https://wa.me/595982678695?text=%C2%A1Hola%21%20Quiero%20empezar%20a%20transmitir%20en%20BIGO%20LIVE%20con%20Suits%20Agency." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Hablar con Suits Agency por WhatsApp</a>
+</section>
+</article>
+<div class="form-card" id="contacto">
                 <h2><i class="fa-solid fa-paper-plane"></i> ¿Prefieres que te escribamos nosotros?</h2>
-                <p class="form-sub">
-                    Déjanos tus datos y te contactamos por WhatsApp para darte el enlace de invitación.
-                    Toma menos de un minuto.
-                </p>
+                <p class="form-sub">Déjanos tus datos para que podamos contactarte por WhatsApp.</p>
 
                 <form id="leadForm" novalidate>
                     <div class="form-field">
                         <label for="fNombre">Nombre</label>
-                        <input type="text" id="fNombre" name="nombre" required autocomplete="given-name" placeholder="Como quieres que te llamemos">
+                        <input type="text" id="fNombre" name="nombre" required autocomplete="given-name" placeholder="Cómo quieres que te llamemos">
                     </div>
 
                     <div class="form-row">
@@ -290,10 +320,11 @@
                             </select>
                         </div>
 
-                        <div class="form-field">
-                            <label for="fEdad">Edad</label>
-                            <input type="number" id="fEdad" name="edad" min="18" max="99" required placeholder="18+">
-                        </div>
+                        <fieldset class="age-check">
+                            <legend>¿Tienes 18 años o más?</legend>
+                            <label><input type="radio" name="edad" value="Sí" required> Sí</label>
+                            <label><input type="radio" name="edad" value="No" required> No</label>
+                        </fieldset>
                     </div>
 
                     <div class="form-field">
@@ -313,37 +344,19 @@
                     </p>
                 </form>
 
-                <div id="leadOk" class="form-ok" hidden>
+                <div id="leadOk" role="status" class="form-ok" hidden>
                     <i class="fa-solid fa-circle-check"></i>
-                    <h3>Listo, recibimos tus datos</h3>
-                    <p>Te escribimos por WhatsApp dentro de las próximas 24 horas. Mientras tanto, ya puedes descargar la app y crear tu cuenta.</p>
+                    <h3>¡Listo!</h3>
+                    <p>Recibimos tu mensaje y te escribiremos por WhatsApp.</p>
                 </div>
 
-                <div id="leadError" class="form-error" hidden>
+                <div id="leadError" role="alert" class="form-error" hidden>
                     No pudimos enviar el formulario. Escríbenos directo por
                     <a href="https://wa.me/595982678695" target="_blank" rel="noopener">WhatsApp</a>.
                 </div>
             </div>
-
-    </div>
-
-
+</main>
 <script>
-/* ============================================================
-   FORMULARIO DE CONTACTO — Suits Agency
-
-   ACTIVO. Los envios llegan a suitsagencylat@gmail.com, la
-   casilla con la que se creo el formulario en formspree.io.
-
-   Plan gratis: 50 envios por mes, historial de 30 dias.
-   Conviene exportar los contactos a una planilla propia antes
-   de que se borren.
-
-   Para cambiar de formulario o de casilla, se crea uno nuevo
-   en formspree.io y se reemplaza el ID de la linea de abajo.
-   Si algun dia vuelve a decir PONER_ID, el formulario valida
-   y muestra el mensaje de exito pero NO envia nada.
-   ============================================================ */
 const FORMSPREE = 'https://formspree.io/f/xgogdrpv';
 
 /* Valor simbolico por lead. No es plata real: le da a GA4 y a Meta
@@ -366,13 +379,18 @@ const MONEDA_LEAD   = 'USD';
         error.hidden = true;
 
         // Validacion propia: mensajes en español y sin recargar
-        const edad = parseInt(form.edad.value, 10);
+        const edad = form.edad.value;
         if (!form.nombre.value.trim() || !form.pais.value || !form.whatsapp.value.trim()) {
             error.hidden = false;
             error.textContent = 'Completa todos los campos para que podamos contactarte.';
             return;
         }
-        if (!edad || edad < 18) {
+        if (!edad) {
+            error.hidden = false;
+            error.textContent = 'Indica si tienes 18 años o más.';
+            return;
+        }
+        if (edad !== 'Sí') {
             error.hidden = false;
             error.textContent = 'Para ser emisor oficial hay que tener 18 años o más.';
             return;
@@ -418,7 +436,6 @@ const MONEDA_LEAD   = 'USD';
     });
 })();
 </script>
-
 <!-- Redes: identico en las siete paginas. El estilo (.social-section)
      vive en styles.css, asi que aca solo va el contenido. -->
 <section class="social-section">
