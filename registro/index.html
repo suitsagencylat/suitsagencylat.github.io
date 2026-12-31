@@ -279,6 +279,13 @@
 .registration .ingreso-tutorial-play{position:absolute;right:12px;bottom:12px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--cyan);color:#051215;font-size:1.25rem;box-shadow:0 3px 15px #0009}
 .registration .ingreso-tutorial-caption{display:block;padding:.8rem 1rem;font-weight:600;line-height:1.45;overflow-wrap:anywhere;text-wrap:balance}
 .registration .ingreso-tutorial-link:hover{border-color:var(--cyan)}
+.registration button.ingreso-tutorial-link{width:100%;padding:0;font:inherit;cursor:pointer}
+.registration .ingreso-tutorial [hidden]{display:none!important}
+.registration .ingreso-tutorial-player{max-width:320px;margin:0 auto}
+.registration .ingreso-tutorial-frame{aspect-ratio:9/16;overflow:hidden;border-radius:15px;background:#08080b}
+.registration .ingreso-tutorial-frame iframe{display:block;width:100%;height:100%;border:0}
+.registration .ingreso-tutorial-close{margin-top:.7rem;background:transparent;color:var(--cyan);font:inherit;border:0;text-decoration:underline;text-underline-offset:.23em;cursor:pointer}
+
 </style>
 </head>
 <body>
@@ -340,10 +347,14 @@
 <li>La postulación es completamente gratuita.</li></ul></section>
 <section id="pasos"><h2>Pasos para unirte a Suits Agency</h2>
 <div class="ingreso-tutorial">
-<a class="ingreso-tutorial-link" href="https://www.youtube.com/shorts/XAFncCnnoF0" target="_blank" rel="noopener noreferrer" aria-label="Ver tutorial Cómo ingresar a Suits Agency en YouTube">
+<button type="button" class="ingreso-tutorial-link" id="ingreso-play" aria-label="Reproducir tutorial Cómo ingresar a Suits Agency" aria-controls="ingreso-player" aria-expanded="false">
 <span class="ingreso-tutorial-visual"><img src="https://i.ytimg.com/vi/XAFncCnnoF0/hqdefault.jpg" alt="Tutorial para ingresar a Suits Agency paso a paso" width="480" height="360" loading="lazy" decoding="async"><span class="ingreso-tutorial-play" aria-hidden="true">▶</span></span>
-<span class="ingreso-tutorial-caption">Cómo ingresar a Suits Agency · Ver tutorial</span>
-</a>
+<span class="ingreso-tutorial-caption">Cómo ingresar a Suits Agency · Reproducir tutorial</span>
+</button>
+<div id="ingreso-player" class="ingreso-tutorial-player" hidden>
+<div class="ingreso-tutorial-frame" id="ingreso-frame"></div>
+<button type="button" id="ingreso-close" class="ingreso-tutorial-close" aria-label="Cerrar reproductor del tutorial">Cerrar video</button>
+</div>
 </div>
 
 <ol class="timeline">
@@ -463,6 +474,12 @@ document.addEventListener("click",e=>{const link=e.target.closest("[data-open-ap
 if(location.hash==="#contacto")openApplication();
 
 });</script>
+<script>
+(()=>{const play=document.getElementById("ingreso-play"),player=document.getElementById("ingreso-player"),frame=document.getElementById("ingreso-frame"),close=document.getElementById("ingreso-close");
+play.addEventListener("click",()=>{const video=document.createElement("iframe");video.title="Cómo ingresar a Suits Agency";video.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";video.allowFullscreen=true;video.referrerPolicy="strict-origin-when-cross-origin";video.src="https://www.youtube-nocookie.com/embed/XAFncCnnoF0?autoplay=1&playsinline=1&rel=0";frame.replaceChildren(video);player.hidden=false;play.hidden=true;play.setAttribute("aria-expanded","true");close.focus({preventScroll:true});});
+close.addEventListener("click",()=>{frame.replaceChildren();player.hidden=true;play.hidden=false;play.setAttribute("aria-expanded","false");play.focus({preventScroll:true});});
+})();
+</script>
 </body>
 </html>
 
