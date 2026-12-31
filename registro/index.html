@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8"><meta name="referrer" content="no-referrer">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Registro Bigo Live: cómo ser emisor oficial | Suits Agency</title>
 
@@ -54,7 +54,7 @@
     font-weight: 700;
     font-size: clamp(2rem,5.4vw,3.65rem);
     line-height: 1.08;
-    letter-spacing: .005em;
+    letter-spacing: .025em;
     text-wrap: balance;
 }
 .guide h1 span, .guide a { color: var(--cyan) }
@@ -195,6 +195,82 @@
   ]
 }
 </script>
+<style>
+/* Private GA-04 preview: existing registration card, inputs and gradient button. */
+.ga04-preview-note{grid-column:1/-1;color:#b9bbc7;font-size:.85rem;padding:0 0 1rem}
+.registration #contacto{padding:clamp(16px,3vw,28px);margin:18px 0 0;min-width:0}
+.registration #contacto>summary{padding:0;min-height:35px;gap:.8rem;font-size:1.24rem;color:white}
+.registration #contacto>summary i{color:var(--accent-blue);margin-right:.4rem}
+.registration #contacto[open]>summary{margin-bottom:12px}
+#ga04{min-width:0;overflow-wrap:anywhere}
+#ga04 [hidden]{display:none!important}
+#ga04 .form-sub{margin:0 0 20px}
+#ga04 .fields{display:block}
+#ga04 .form-field label,#ga04 .form-field input,#ga04 .form-field select{font-size:.94rem}
+#ga04 fieldset{border:0;padding:0;min-width:0;margin:0 0 16px}
+#ga04 legend{font-size:.94rem;color:var(--muted);font-weight:600;margin:0 0 8px}
+#ga04 .age-check{display:block}
+#ga04 .options{display:grid;gap:6px}
+#ga04 .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+#ga04 .choice{display:flex;align-items:center;gap:9px;min-width:0;min-height:44px;cursor:pointer;color:white;font-size:.94rem}
+#ga04 .choice input{width:18px;height:18px;flex:0 0 18px;margin:0;accent-color:var(--cyan)}
+#ga04 .age-check .choice{padding:.4rem .6rem;text-align:center;overflow-wrap:anywhere}
+#ga04 .choice:not(.consent):has(input:checked){color:var(--cyan)}
+#ga04 .all{color:var(--muted)}
+#ga04 .inset{padding:0 0 10px;margin:0 0 12px}
+#ga04 .inset label{display:block;margin-bottom:6px;color:var(--muted);font-weight:600;font-size:.94rem}
+#ga04 .inset :is(input[type=file],input:not([type])){width:100%;min-width:0;max-width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--glass-border);background:rgba(0,0,0,.35);font:inherit;color:white}
+#ga04 .inset small{display:block;font-size:.85rem;color:var(--muted);margin:.35rem 0 .8rem}
+#ga04 .optional{font-weight:400}
+#ga04 input[type=file]::file-selector-button{font:inherit;white-space:normal;padding:.35rem .55rem;border:0;border-radius:6px;background:#24242e;color:white;margin-right:.4rem;max-width:100%}
+#ga04 .error{display:block;color:#ffb3b3!important;font-size:.85rem;margin:.4rem 0}
+#ga04 .error:empty{display:none!important}
+#ga04 [aria-invalid=true]:not([type=radio]):not([type=checkbox]){border-color:#ffb3b3}
+#ga04 .consent{align-items:flex-start;margin:16px 0 6px;font-size:.88rem;color:var(--muted)}
+#ga04 .consent input{margin-top:.18rem}
+#ga04 .form-btn{white-space:normal;overflow-wrap:anywhere}
+#ga04 .notice,#ga04 #form-status,#ga04 #success-status{font-size:.88rem;margin:.65rem 0;color:var(--muted)}
+#ga04 #file-preview{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+#ga04 #thumb{max-width:100%;max-height:150px;object-fit:contain;border-radius:8px}
+#ga04 #success{margin:0}
+#ga04 pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;padding:12px;background:rgba(0,0,0,.35);border:1px solid var(--glass-border);border-radius:10px}
+#ga04 .primary:not(.form-btn),#ga04 .secondary{display:block;padding:12px;width:100%;border:1px solid var(--cyan);border-radius:10px;background:transparent;color:var(--cyan);font:inherit;text-align:center;cursor:pointer;margin:.65rem 0;text-decoration:none}
+#ga04 .quiet{border:none;background:none;color:var(--cyan);font:inherit;text-decoration:underline;cursor:pointer;padding:.5rem 0}
+@media(min-width:960px){.registration{grid-template-rows:auto auto 1fr}.registration>.intro{grid-column:1;grid-row:2}.registration>article{grid-column:1;grid-row:3}.registration #contacto{grid-column:2;grid-row:2/4;align-self:start;margin:0}}
+@media(max-width:540px){.registration #contacto{margin-top:10px}.registration #contacto>summary{font-size:1.15rem}#ga04 .choice{overflow-wrap:anywhere}.wa-float{bottom:14px}}
+
+</style>
+<style>
+/* GA-04: a single primary action; preserve the approved form and its controls. */
+.guide.registration.registration-ordered{display:block;max-width:850px;padding:clamp(24px,4.4vw,60px) clamp(18px,5vw,46px) 0}
+.registration-ordered .ga04-preview-note{text-align:center;padding:0 0 1.1rem}
+.registration-ordered>.intro{text-align:center;max-width:760px;margin:0 auto}
+.registration-ordered>.intro h1{font-size:clamp(2.15rem,5.8vw,3.75rem);line-height:1.08;text-align:center;text-wrap:balance;margin:0 auto 1.1rem}
+.registration-ordered>.intro p{max-width:670px;margin:0 auto;line-height:1.65}
+.registration-ordered #contacto{max-width:620px;width:100%;margin:1.7rem auto 0;scroll-margin-top:100px}
+.registration-ordered #contacto:not([open]){border-color:rgba(0,232,255,.48);background:linear-gradient(115deg,#082025,#0e0e12 65%);padding:clamp(16px,3vw,23px)}
+.registration-ordered #contacto:not([open])>summary{color:var(--cyan);font-size:1.28rem;min-height:38px}
+.registration-ordered .registration-queries{max-width:620px;margin:1rem auto 0;text-align:center}
+.registration-ordered .registration-queries p{margin:.45rem 0}
+.registration-ordered .consult-link{color:var(--cyan);font-size:.94rem;text-decoration:underline}
+.registration-ordered .consult-link i{margin-right:.3rem}
+.registration-ordered .registration-queries .small{font-size:.89rem;color:var(--muted)}
+.registration-ordered>article{margin:clamp(35px,6vw,58px) auto 0;max-width:758px}
+.registration-ordered>article>section{margin-top:clamp(30px,5vw,48px)}
+.registration-ordered>article>section:first-child{margin-top:0}
+.registration-ordered>article>section:not(.requirements):not(.security):not(:first-child){padding-top:clamp(24px,3.5vw,36px);border-top:var(--rule)}
+.registration-ordered>article>section h2{margin-bottom:1rem}
+.registration-ordered .benefits{padding-left:1.25rem}
+.registration-ordered .guide-reference{margin:1.25rem 0 0;font-size:.95rem}
+.registration-ordered .last{padding-bottom:1rem}
+.registration-ordered .last .contact{min-width:min(100%,300px)}
+@media(max-width:540px){.registration-ordered>.intro h1{font-size:clamp(2rem,7.5vw,2.55rem)}.registration-ordered #contacto{margin-top:1.4rem}.registration-ordered .registration-queries{margin-top:.8rem}.registration-ordered .last .contact{min-width:0}}
+/* Keep the action label compact on narrow phones; allow wrap for enlarged text. */
+.registration-ordered #contacto>summary>span{display:flex;align-items:center;gap:.45rem;min-width:0}
+.registration-ordered #contacto>summary>span i{margin:0;flex:none}
+@media(max-width:540px){.registration-ordered #contacto:not([open])>summary{font-size:1.12rem}}
+
+</style>
 </head>
 <body>
     <div class="overlay-bg" id="overlay"></div>
@@ -224,15 +300,25 @@
 
 <script src="https://suitsagency.lat/include.js" defer></script>
 <script src="https://suitsagency.lat/tracking.js" defer></script>
-<main class="guide registration">
+<main class="guide registration registration-ordered">
 <header class="intro">
-<h1>Únete a <span>Suits Agency</span> y conviértete en emisor oficial de BIGO LIVE</h1>
-<p>Te acompañamos desde tu primera transmisión con capacitación personalizada, información transparente sobre pagos y libertad total para elegir tus horarios. Puedes incorporarte sin necesidad de tener seguidores ni experiencia previa.</p>
-<a class="contact" href="https://wa.me/595982678695?text=%C2%A1Hola%21%20Quiero%20postular%20a%20Suits%20Agency%20para%20ser%20emisor%20oficial%20en%20BIGO%20LIVE." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Postular por WhatsApp</a>
-<p class="small">Atención directa y humana. Solo te pediremos tu ID de BIGO si decides avanzar.</p>
-<a class="alt" href="#contacto">Prefiero que me contacten</a>
-<p class="small"><a href="/como-ser-emisor-oficial-bigo-live/">Consulta la guía para ser emisor oficial de BIGO LIVE</a></p>
+<h1>Conviértete en emisor oficial de BIGO LIVE<span></span></h1>
+<p>Empieza sin seguidores ni experiencia. Te capacitamos desde el primer directo, te explicamos con transparencia cómo se paga y tú eliges tus horarios y contenido</p>
 </header>
+<details class="form-card" id="contacto"><summary id="ga04-toggle"><span><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Completar mi postulación</span></summary><div id="ga04"><p class="form-sub">Cuéntanos qué necesitas para poder orientarte.</p><form id="application" novalidate><div class="fields"><div class="form-field"><label for="name">Nombre</label><input type="text" id="name" name="name" autocomplete="given-name" maxlength="80" aria-describedby="err-name" required><small class="error" id="err-name"></small></div><div class="form-field"><label for="country">País de residencia</label><select id="country" required aria-describedby="err-country"><option value="">Selecciona tu país</option></select><small class="error" id="err-country"></small></div></div>
+<fieldset class="age-check"><legend>¿Tienes 18 años o más?</legend><div class="options two"><label class="choice"><input type="radio" name="age" value="yes"> Sí</label><label class="choice"><input type="radio" name="age" value="no"> No</label></div><small class="error" id="err-age" aria-live="polite"></small></fieldset>
+<fieldset><legend>¿Qué te gustaría solicitar?</legend><div class="options"><label class="choice"><input type="checkbox" id="invite" value="invite"><span>Recibir la invitación de Suits Agency</span></label><label class="choice"><input type="checkbox" id="info" value="info"><span>Recibir más información</span></label><label class="choice all"><input type="checkbox" id="all"><span>Seleccionar todas</span></label></div><small class="error" id="err-requests"></small></fieldset>
+<fieldset class="age-check"><legend>¿Ya tienes una cuenta en BIGO LIVE?</legend><div class="options two"><label class="choice"><input type="radio" name="account" value="yes"> Sí</label><label class="choice"><input type="radio" name="account" value="no"> No, todavía no</label></div><small class="error" id="err-account"></small></fieldset>
+<div id="account-fields" class="inset" hidden><label for="bigoId">Tu ID de BIGO LIVE</label><input id="bigoId" name="bigoId" maxlength="80" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Escribe o pega tu ID" aria-describedby="id-help err-bigoId"><small id="id-help">Entra a «Yo» y toca tu foto de perfil. El ID está debajo de tu nombre. Si solo buscas información, puedes dejarlo vacío.</small><small class="error" id="err-bigoId"></small><label for="image" class="upload-label">Captura de tu perfil <span class="optional">Opcional</span></label><input type="file" id="image" accept="image/jpeg,image/png,image/webp" aria-describedby="image-help err-image"><small id="image-help">JPG, PNG o WebP · hasta 5 MB. Solo el perfil y el ID, sin otros datos privados.</small><small class="error" id="err-image"></small><div id="file-preview" hidden><img id="thumb" alt="Vista previa de la captura"><button type="button" class="quiet" id="remove-image">Quitar captura</button></div></div>
+<p class="inset muted" id="no-account" hidden>No te preocupes. Te orientaremos para crear tu cuenta y encontrar tu ID.</p>
+<label class="choice consent"><input type="checkbox" id="consent"><span>Acepto la política de privacidad para gestionar mi solicitud.</span></label><small class="error" id="err-consent"></small>
+<div hidden aria-hidden="true"><label for="website">No completar</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div><button class="form-btn primary" type="submit" id="submit">Enviar solicitud</button><p class="form-legal">Tu solicitud se guarda de forma privada para que podamos orientarte. <a href="https://suitsagency.lat/privacidad/" target="_blank" rel="noopener noreferrer">Ver privacidad</a>.</p><p id="form-status" role="status" aria-live="polite"></p></form>
+<section id="success" hidden tabindex="-1"><h2>Solicitud recibida</h2><p>Ya recibimos tu solicitud. Para que podamos contactarte, envíanos tu referencia por WhatsApp.</p><pre id="message"></pre><button class="primary" id="copy" type="button">Copiar referencia</button><a class="secondary" id="wa" target="_blank" rel="noopener noreferrer">Continuar por WhatsApp</a><p class="notice">Si adjuntaste una captura, ya está guardada de forma privada. No necesitas volver a enviarla.</p><button class="quiet" id="again" type="button">Nueva solicitud</button><p id="success-status" role="status"></p></section>
+</div></details>
+<div class="registration-queries">
+<p><a class="consult-link" href="https://wa.me/595982678695?text=Hola%21%20Tengo%20una%20consulta%20sobre%20Suits%20Agency." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> ¿Tienes dudas? Consúltanos por WhatsApp</a></p>
+<p class="small">Atención directa y humana. Solo te pediremos tu ID de BIGO si decides avanzar.</p>
+</div>
 <article>
 <section><h2>¿Qué obtienes al unirte a Suits Agency?</h2><ul class="benefits"><li><strong>Acompañamiento desde el día uno</strong>: orientación personalizada antes y después de tu primera transmisión.</li>
 <li><strong>Recursos didácticos</strong>: en Suits Academy encontrarás guías sobre las normas, la seguridad, el uso de la app y cómo interactuar con tu audiencia.</li>
@@ -245,18 +331,19 @@
 <li>La postulación es completamente gratuita.</li></ul></section>
 <section id="pasos"><h2>Pasos para unirte a Suits Agency</h2>
 <ol class="timeline">
-<li><strong>Escríbenos por WhatsApp</strong><br>Resolvemos tus dudas y te orientamos durante todo el proceso de incorporación.</li>
+<li><strong><a href="#contacto" data-open-application>Completa tu postulación</a></strong><br>Resolvemos tus dudas y te orientamos durante todo el proceso de incorporación.</li>
 <li><strong>Descarga BIGO LIVE</strong><br>Instala la aplicación y crea tu cuenta. Si ya tienes una, continúa con el siguiente paso.
 <p class="links"><a href="https://play.google.com/store/apps/details?id=sg.bigo.live">Google Play</a><a href="https://apps.apple.com/app/bigo-live-live-stream/id1077138249">App Store</a></p></li>
-<li><strong>Envíanos tu ID de BIGO</strong><br>• Abre BIGO LIVE y pulsa en «Yo».<br>• Toca tu foto de perfil.<br>• Encontrarás tu ID debajo de tu nombre.<br>Cópialo o envíanos una captura de pantalla por WhatsApp.</li>
+<li><strong>Envíanos tu ID de BIGO</strong><br>• Abre BIGO LIVE y pulsa en «Yo».<br>• Toca tu foto de perfil.<br>• Encontrarás tu ID debajo de tu nombre.<br>Cópialo o adjunta una captura de pantalla en el formulario.</li>
 <li><strong>Acepta nuestra invitación</strong><br>Te enviaremos una invitación directamente a tu cuenta de BIGO LIVE.<br>• Ingresa en «Chats».<br>• Abre la conversación de Suits Agency.<br>• Pulsa «Aceptar invitación» y luego «Confirmar».</li>
 <li><strong>Confirma tu incorporación</strong><br>Avísanos por WhatsApp cuando hayas aceptado la invitación para que podamos presentar tu solicitud ante BIGO LIVE.</li>
 <li><strong>Aprobación de BIGO LIVE</strong><br>La aprobación puede demorar de uno a tres días hábiles. La aplicación te notificará automáticamente cuando tu solicitud sea aprobada.</li>
 </ol>
+<p class="guide-reference"><a href="https://suitsagency.lat/como-ser-emisor-oficial-bigo-live/">Consulta la guía para ser emisor oficial de BIGO LIVE</a></p>
 </section>
 <section id="cat-horarios" class="activity">
 <h2>¿Qué pasa con las horas y semillas que acumules antes de la aprobación?</h2>
-<p><strong>En la modalidad mensual</strong>: una vez que BIGO LIVE aprueba tu solicitud de emisor oficial, reconoce para la meta de ese mes todas las horas válidas y todas las semillas acumuladas desde el día 1 del mes, incluidas las anteriores a aceptar la invitación y las realizadas durante la revisión.</p><p><strong>En la modalidad semanal</strong>: una vez aprobada tu solicitud, BIGO LIVE reconoce para la meta de esa semana todas las horas válidas y todas las semillas acumuladas desde el lunes de esa misma semana, incluyendo la actividad previa y durante la revisión.</p>
+<p><strong>En la modalidad mensual:</strong><br>Tras la aprobación, todas las horas válidas y semillas acumuladas desde el inicio del mes contarán para tu meta, incluso las anteriores a la invitación.</p><p><strong>En la modalidad semanal</strong>: Tras la aprobación, todas las horas válidas y semillas acumuladas desde el lunes de esa misma semana contarán para tu meta, incluyendo la actividad previa y durante la revisión.</p>
 <p><strong>Recuerda</strong>: para que una hora cuente como válida debes transmitir con cámara encendida y participación activa (mínimo 30 minutos diarios; no cuentan transmisiones de audio, avatar, videos pregrabados ni períodos de inactividad).</p>
 <h3>¿Cuándo se actualiza Live Data?</h3>
 <p>La actividad realizada antes de la aprobación durante el ciclo vigente puede tardar <b>hasta 48 horas</b> en reflejarse. A partir de la aprobación, tus horas válidas y semillas se actualizan en tiempo real.</p>
@@ -269,7 +356,7 @@
 </details>
 <details id="ingresos" class="question">
 <summary>¿Cómo se gana dinero en BIGO LIVE?</summary>
-<div class="answer"><p>Por dos vías paralelas: los regalos de los espectadores se convierten en semillas en tu monedero (210 semillas = 1 USD) y, como emisor oficial, puedes recibir una remuneración extra de BIGO LIVE al cumplir las metas de semillas y horas válidas de tu modalidad. Puedes consultar los detalles y calculadoras en <a href="/pagos/">/pagos/</a>.</p></div>
+<div class="answer"><p>Por dos vías paralelas: los regalos de los espectadores se convierten en semillas en tu monedero (210 semillas = 1 USD) y, como emisor oficial, puedes recibir una remuneración extra de BIGO LIVE al cumplir las metas de semillas y horas válidas de tu modalidad. Puedes consultar los detalles y calculadoras en <a href="https://suitsagency.lat/pagos/">/pagos/</a>.</p></div>
 </details>
 <details id="aprobacion" class="question">
 <summary>¿Cuánto tarda BIGO LIVE en aprobar mi solicitud?</summary>
@@ -281,163 +368,13 @@
 <p>Tus semillas permanecerán en tu monedero, incluso si tu contrato se cancela por inactividad.</p></div>
 </details>
 </section>
-<section class="last"><h2>¿Listo para dar tu primer paso en BIGO LIVE?</h2><p>Escríbenos por WhatsApp, coméntanos si ya tienes cuenta y resolvemos todas tus dudas sin compromiso.</p>
-<a class="contact" href="https://wa.me/595982678695?text=%C2%A1Hola%21%20Quiero%20empezar%20a%20transmitir%20en%20BIGO%20LIVE%20con%20Suits%20Agency." target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Hablar con Suits Agency por WhatsApp</a>
+<section class="last"><h2>¿Listo para dar tu primer paso en BIGO LIVE?</h2>
+<a class="contact" href="#contacto" data-open-application>Completar mi postulación</a>
+<p class="small"><a class="consult-link" href="https://wa.me/595982678695?text=Hola%21%20Tengo%20una%20consulta%20sobre%20Suits%20Agency." target="_blank" rel="noopener noreferrer">¿Tienes dudas? Consúltanos por WhatsApp</a></p>
 </section>
 </article>
-<div class="form-card" id="contacto">
-                <h2><i class="fa-solid fa-paper-plane"></i> ¿Prefieres que te escribamos nosotros?</h2>
-                <p class="form-sub">Déjanos tus datos para que podamos contactarte por WhatsApp.</p>
-
-                <form id="leadForm" novalidate>
-                    <div class="form-field">
-                        <label for="fNombre">Nombre</label>
-                        <input type="text" id="fNombre" name="nombre" required autocomplete="given-name" placeholder="Cómo quieres que te llamemos">
-                    </div>
-
-                    <div class="form-row">
-                        <div class="form-field">
-                            <label for="fPais">País</label>
-                            <select id="fPais" name="pais" required>
-                                <option value="">Elige tu país</option>
-                                <option>Colombia</option>
-                                <option>México</option>
-                                <option>Argentina</option>
-                                <option>Perú</option>
-                                <option>Venezuela</option>
-                                <option>Chile</option>
-                                <option>Ecuador</option>
-                                <option>Guatemala</option>
-                                <option>Bolivia</option>
-                                <option>República Dominicana</option>
-                                <option>Cuba</option>
-                                <option>Honduras</option>
-                                <option>Nicaragua</option>
-                                <option>El Salvador</option>
-                                <option>Costa Rica</option>
-                                <option>Panamá</option>
-                                <option>Uruguay</option>
-                                <option>Puerto Rico</option>
-                                <option>Otro país de LATAM o el Caribe</option>
-                            </select>
-                        </div>
-
-                        <fieldset class="age-check">
-                            <legend>¿Tienes 18 años o más?</legend>
-                            <label><input type="radio" name="edad" value="Sí" required> Sí</label>
-                            <label><input type="radio" name="edad" value="No" required> No</label>
-                        </fieldset>
-                    </div>
-
-                    <div class="form-field">
-                        <label for="fWhatsapp">WhatsApp (con código de país)</label>
-                        <input type="tel" id="fWhatsapp" name="whatsapp" required autocomplete="tel" placeholder="+595 981 000000">
-                    </div>
-
-                    <!-- Trampa para bots: si viene llena, no se envia -->
-                    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp-field">
-
-                    <button type="submit" id="leadBtn" class="form-btn">QUIERO QUE ME CONTACTEN</button>
-
-                    <p class="form-legal">
-                        Solo usamos tus datos para contactarte sobre la agencia.
-                        Puedes pedir que los borremos cuando quieras.
-                        <a href="https://suitsagency.lat/privacidad/">Ver privacidad</a>.
-                    </p>
-                </form>
-
-                <div id="leadOk" role="status" class="form-ok" hidden>
-                    <i class="fa-solid fa-circle-check"></i>
-                    <h3>¡Listo!</h3>
-                    <p>Recibimos tu mensaje y te escribiremos por WhatsApp.</p>
-                </div>
-
-                <div id="leadError" role="alert" class="form-error" hidden>
-                    No pudimos enviar el formulario. Escríbenos directo por
-                    <a href="https://wa.me/595982678695" target="_blank" rel="noopener">WhatsApp</a>.
-                </div>
-            </div>
 </main>
-<script>
-const FORMSPREE = 'https://formspree.io/f/xgogdrpv';
 
-/* Valor simbolico por lead. No es plata real: le da a GA4 y a Meta
-   una unidad con la que comparar campanas y fuentes de trafico
-   (sin un value, esos reportes quedan todos en cero). Si algun dia
-   se calcula cuanto vale de verdad un postulante, se cambia aca. */
-const VALOR_LEAD    = 1;
-const MONEDA_LEAD   = 'USD';
-
-(function () {
-    const form  = document.getElementById('leadForm');
-    if (!form) return;
-
-    const btn   = document.getElementById('leadBtn');
-    const ok    = document.getElementById('leadOk');
-    const error = document.getElementById('leadError');
-
-    form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        error.hidden = true;
-
-        // Validacion propia: mensajes en español y sin recargar
-        const edad = form.edad.value;
-        if (!form.nombre.value.trim() || !form.pais.value || !form.whatsapp.value.trim()) {
-            error.hidden = false;
-            error.textContent = 'Completa todos los campos para que podamos contactarte.';
-            return;
-        }
-        if (!edad) {
-            error.hidden = false;
-            error.textContent = 'Indica si tienes 18 años o más.';
-            return;
-        }
-        if (edad !== 'Sí') {
-            error.hidden = false;
-            error.textContent = 'Para ser emisor oficial hay que tener 18 años o más.';
-            return;
-        }
-
-        btn.disabled = true;
-        btn.textContent = 'ENVIANDO...';
-
-        const datos = new FormData(form);
-        datos.append('_subject', 'Nuevo postulante — Suits Agency');
-
-        try {
-            if (FORMSPREE.indexOf('PONER_ID') === -1) {
-                const r = await fetch(FORMSPREE, {
-                    method: 'POST',
-                    body: datos,
-                    headers: { 'Accept': 'application/json' }
-                });
-                if (!r.ok) throw new Error('respuesta ' + r.status);
-            }
-
-            form.hidden = true;
-            ok.hidden = false;
-            ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
-
-            // Conversion. En GA4 va como 'generate_lead', que es uno de los
-            // eventos que GA4 ya entiende y usa en sus reportes de conversion
-            // predefinidos; un nombre propio como 'lead_formulario' habria
-            // quedado afuera de todo eso. En Meta sigue siendo 'Lead'.
-            if (window.suitsEvento) {
-                window.suitsEvento('generate_lead', 'Lead', {
-                    pais:     form.pais.value,
-                    value:    VALOR_LEAD,
-                    currency: MONEDA_LEAD
-                });
-            }
-        } catch (err) {
-            error.hidden = false;
-            error.innerHTML = 'No pudimos enviar el formulario. Escríbenos directo por <a href="https://wa.me/595982678695" target="_blank" rel="noopener">WhatsApp</a>.';
-            btn.disabled = false;
-            btn.textContent = 'QUIERO QUE ME CONTACTEN';
-        }
-    });
-})();
-</script>
 <!-- Redes: identico en las siete paginas. El estilo (.social-section)
      vive en styles.css, asi que aca solo va el contenido. -->
 <section class="social-section">
@@ -455,6 +392,61 @@ const MONEDA_LEAD   = 'USD';
 &copy; 2026 Suits Agency | Registro Oficial. | <a href="https://suitsagency.lat/privacidad/" class="footer-link">Privacidad</a>
 </footer>
 
+<a class="wa-float" href="https://wa.me/595982678695?text=Hola%21%20Estoy%20por%20registrarme%20y%20tengo%20una%20duda." target="_blank" rel="noopener noreferrer" aria-label="Consultas por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span>Consultas</span></a>
+<script type="module">
+const countries=["Colombia","Perú","Venezuela","Ecuador","República Dominicana","México","Argentina","Paraguay","Bolivia","Chile","Uruguay","Costa Rica","Panamá","Guatemala","Honduras","El Salvador","Nicaragua","Cuba","Puerto Rico","Otro país de LATAM o el Caribe"];
+const allowedRequests=["invite","info"];
+const maxImage=5*1024*1024;
+function validate(v){
+ const errors={};
+ if(typeof v.name!=="string"||v.name.trim().length<2||v.name.trim().length>80||/[\r\n]/.test(v.name))errors.name="Escribe tu nombre (entre 2 y 80 caracteres).";
+ if(!countries.includes(v.country))errors.country="Selecciona tu país.";
+ if(v.age!=="yes")errors.age="Debes tener 18 años o más para postularte.";
+ if(!["yes","no"].includes(v.account))errors.account="Indica si ya tienes una cuenta.";
+ if(!Array.isArray(v.requests)||!v.requests.length||v.requests.some(x=>!allowedRequests.includes(x))||new Set(v.requests).size!==v.requests.length)errors.requests="Selecciona al menos una solicitud.";
+ if(v.account==="yes"){
+  if(typeof v.bigoId!=="string"||v.bigoId.length>80||/[\s\x00-\x1f]/.test(v.bigoId))errors.bigoId="Copia el ID tal como aparece en tu perfil, sin espacios.";
+  else if(v.requests?.includes("invite")&&!v.bigoId&&!v.hasImage)errors.bigoId="Escribe tu ID o adjunta una captura donde se vea.";
+ }
+ return errors;
+}
+
+
+const $=id=>document.getElementById(id),form=$("application");
+for(const c of countries){const o=document.createElement("option");o.value=c;o.textContent=c;$("country").append(o)}
+let file=null,previewUrl=null,pending=false,requestId=crypto.randomUUID(),imageIssue="";
+const selected=n=>form.querySelector('input[name="'+n+'"]:checked')?.value||"";
+function removeImage(){imageIssue="";$("err-image").textContent="";$("image").removeAttribute("aria-invalid");file=null;$("image").value="";if(previewUrl)URL.revokeObjectURL(previewUrl);previewUrl=null;$("thumb").removeAttribute("src");$("file-preview").hidden=true;}
+function accountChanged(){const yes=selected("account")==="yes";$("account-fields").hidden=!yes;$("no-account").hidden=selected("account")!=="no";if(!yes){$("bigoId").value="";removeImage();}}
+function requests(){return ["invite","info"].filter(x=>$(x).checked)}
+function syncAll(){$("all").checked=requests().length===2;$("all").indeterminate=requests().length===1;}
+function clearErrors(){for(const e of document.querySelectorAll(".error"))e.textContent="";document.querySelectorAll("[aria-invalid=true]").forEach(x=>x.removeAttribute("aria-invalid"));}
+function errors(obj){for(const [key,value] of Object.entries(obj)){const e=$("err-"+key);if(e)e.textContent=value;const field=$(key);if(field)field.setAttribute("aria-invalid","true");else form.querySelectorAll('[name="'+key+'"]').forEach(x=>x.setAttribute("aria-invalid","true"))}const first=["name","country","age","requests","account","bigoId","image","consent"].find(k=>Object.hasOwn(obj,k))||Object.keys(obj)[0];const focus=$(first)||form.querySelector('[name="'+first+'"]')||$("invite");focus?.focus();}
+form.addEventListener("input",e=>{if(!pending)requestId=crypto.randomUUID();const field=e.target.id||e.target.name;if($("err-"+field))$("err-"+field).textContent=""; e.target.removeAttribute("aria-invalid"); if(e.target.name)form.querySelectorAll('[name="'+e.target.name+'"]').forEach(x=>x.removeAttribute("aria-invalid"));if(e.target.id==="invite"||e.target.id==="info"){$("err-requests").textContent="";syncAll();}if(e.target.name==="age"&&selected("age")==="no")$("err-age").textContent="La incorporación es solo para personas de 18 años o más.";});
+form.addEventListener("change",e=>{if(e.target.name==="account")accountChanged()});
+$("all").addEventListener("change",()=>{$("invite").checked=$("info").checked=$("all").checked;syncAll();$("err-requests").textContent=""});
+$("image").addEventListener("change",()=>{const f=$("image").files[0];if(previewUrl)URL.revokeObjectURL(previewUrl);file=null;previewUrl=null;$("file-preview").hidden=true;$("err-image").textContent="";imageIssue="";if(!f)return;if(!["image/jpeg","image/png","image/webp"].includes(f.type)||f.size>maxImage){imageIssue="Usa una imagen JPG, PNG o WebP de hasta 5 MB, o continúa sin captura."; $("err-image").textContent=imageIssue;$("image").value="";$("file-preview").hidden=false;$("thumb").hidden=true;return;}file=f;$("thumb").hidden=false;previewUrl=URL.createObjectURL(f);$("thumb").src=previewUrl;$("file-preview").hidden=false});
+$("remove-image").onclick=()=>{removeImage();requestId=crypto.randomUUID()};
+form.onsubmit=async e=>{e.preventDefault();if(pending)return;clearErrors();$("form-status").textContent="";
+ const v={name:$("name").value.trim(),country:$("country").value,age:selected("age"),account:selected("account"),bigoId:$("bigoId").value.trim(),requests:requests(),hasImage:!!file};
+ const invalid=validate(v);if(imageIssue)invalid.image=imageIssue;if(!$("consent").checked)invalid.consent="Lee y acepta la política de privacidad.";if(Object.keys(invalid).length){errors(invalid);return;}
+ const fd=new FormData();for(const k of ["name","country","age","account","bigoId"])fd.append(k,v[k]);for(const val of v.requests)fd.append("requests",val);fd.append("id",requestId);fd.append("consent","yes");fd.append("website",$("website").value);if(file)fd.append("image",file);
+ pending=true;const inputs=[...form.querySelectorAll("input,select,button")];inputs.forEach(x=>x.disabled=true);$("submit").textContent="Enviando…";$("form-status").textContent="Enviando solicitud.";
+ try{const r=await fetch("https://suits-postulaciones.fjiglesias-e.chatgpt.site/api/intake",{method:"POST",body:fd,credentials:"omit",cache:"no-store",signal:AbortSignal.timeout(25000)});let result;try{result=await r.json()}catch{throw Error("No recibimos una respuesta válida. Reintenta.")}if(!r.ok){if(result.fields){inputs.forEach(x=>x.disabled=false);errors(result.fields)}throw Error(result.error||"No se pudo enviar.")}if(!result.saved||result.id!==requestId)throw Error("No se pudo confirmar la recepción. Reintenta.");const msg="Hola, Suits Agency. Envié mi postulación. Mi referencia es: "+result.id;$("message").textContent=msg;$("wa").href="https://wa.me/595982678695?text="+encodeURIComponent(msg);form.hidden=true;$("success").hidden=false;$("success").focus();}
+ catch(err){$("form-status").textContent=err.message||"No se pudo enviar. Reintenta.";}
+ finally{pending=false;inputs.forEach(x=>x.disabled=false);$("submit").textContent="Enviar solicitud";$("form-status").textContent=$("success").hidden?$("form-status").textContent:"";}
+};
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("message").textContent);$("success-status").textContent="Mensaje copiado."}catch{$("success-status").textContent="Selecciona y copia el mensaje manualmente."}};
+$("again").onclick=()=>{form.reset();removeImage();clearErrors();accountChanged();syncAll();requestId=crypto.randomUUID();$("success").hidden=true;form.hidden=false;$("form-status").textContent="";$("success-status").textContent="";$("name").focus()};
+
+</script>
+<script>document.addEventListener("DOMContentLoaded",()=>{
+const panel=document.getElementById("contacto"),toggle=document.getElementById("ga04-toggle");
+function openApplication(){panel.open=true;toggle.focus({preventScroll:true});panel.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"instant":"smooth"});}
+document.addEventListener("click",e=>{const link=e.target.closest("[data-open-application]");if(!link)return;e.preventDefault();openApplication();});
+if(location.hash==="#contacto")openApplication();
+
+});</script>
 </body>
 </html>
 
