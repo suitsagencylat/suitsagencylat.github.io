@@ -29,9 +29,10 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="https://suitsagency.lat/styles.css">
+    <link rel="stylesheet" href="/identidad-2027.css">
 
     <style>
 .guide {
@@ -287,6 +288,54 @@
 .registration .ingreso-tutorial-close{margin-top:.7rem;background:transparent;color:var(--cyan);font:inherit;border:0;text-decoration:underline;text-underline-offset:.23em;cursor:pointer}
 
 </style>
+<style>
+
+/* Registro — identidad corporativa compartida y acciones de postulación. */
+.guide.registration.registration-ordered { padding-top:clamp(42px,5.4vw,72px); }
+.registration-ordered>.intro h1 { font-family:var(--font-display); font-weight:700; font-size:clamp(2.15rem,5.4vw,3.65rem); letter-spacing:.015em; line-height:1.14; text-wrap:balance; color:var(--text-primary); }
+.registration-ordered>.intro h1 span { color:var(--cyan); }
+.registration-ordered>.intro p { line-height:1.75; }
+.registration-ordered article h2 { font-family:var(--font-display); font-weight:700; font-size:clamp(1.55rem,3.5vw,2rem); letter-spacing:.015em; line-height:1.2; text-align:center; }
+.registration-ordered article h3 { font-family:var(--font-secondary); font-weight:500; font-size:1.3rem; letter-spacing:.01em; }
+.registration-ordered #contacto { border:1px solid rgba(97,63,220,.7); background:#11101A; border-radius:16px; }
+.registration-ordered #contacto:not([open]) { background:var(--accent-violet); border-color:var(--accent-violet); }
+.registration-ordered #contacto:not([open])>summary { color:#fff; font-size:1.15rem; min-height:40px; }
+.registration-ordered #contacto:not([open])>summary i { color:#fff; }
+.registration-ordered #contacto:not([open])>summary::after { border-color:#fff; }
+.registration-ordered #contacto:not([open]):hover { background:#7454E6; }
+.registration-ordered #contacto[open]>summary { color:var(--cyan); font-size:1.15rem; }
+.registration-ordered #contacto>summary>span { overflow-wrap:anywhere; }
+.registration-ordered #ga04 .form-sub { color:#c6c6d1; }
+#ga04 .form-field label,#ga04 legend,#ga04 .inset label { color:#e7e6ee; }
+#ga04 .form-field :is(input,select),#ga04 .inset :is(input[type=file],input:not([type])) { background:#090910; border:1px solid rgba(185,169,255,.35); border-radius:10px; }
+#ga04 .form-field :is(input,select):focus,#ga04 .inset :is(input[type=file],input:not([type])):focus { border-color:var(--cyan); }
+#ga04 select { color-scheme:dark; }
+#ga04 .age-check .choice { background:#090910; border-color:rgba(185,169,255,.35); border-radius:10px; }
+#ga04 .age-check .choice:has(:checked) { background:#1B1432; border-color:var(--accent-violet); color:var(--cyan); }
+#ga04 .choice > span { min-width:0; overflow-wrap:anywhere; }
+#ga04 .form-btn { background:var(--accent-violet); border-color:var(--accent-violet); border-radius:12px; }
+#ga04 .form-btn:hover:not(:disabled) { background:#7454E6; box-shadow:0 0 20px rgba(97,63,220,.3); }
+#ga04 .form-legal a { color:var(--cyan); }
+.registration-ordered .requirements { border-color:rgba(97,63,220,.64); background:#11101A; }
+.registration-ordered .timeline li::before { background:#1B1432; border-color:rgba(97,63,220,.8); color:var(--cyan); }
+.registration-ordered .timeline li:not(:last-child)::after { border-left-color:rgba(97,63,220,.48); }
+.registration-ordered .guide-reference a,.registration-ordered .consult-link { color:var(--cyan); }
+.registration-ordered .links a { background:#11101A; border-color:rgba(97,63,220,.56); }
+.registration-ordered .ingreso-tutorial-link { border-color:rgba(97,63,220,.55); background:#11101A; }
+.registration-ordered .ingreso-tutorial-play { background:var(--accent-violet); color:#fff; }
+.registration-ordered .last .contact { background:var(--accent-violet); color:#fff; border:1px solid var(--accent-violet); }
+.registration-ordered .last .contact:hover { background:#7454E6; }
+.registration-ordered .question summary { overflow-wrap:anywhere; }
+.wa-float.registro-sin-solapamiento { opacity:0; visibility:hidden; pointer-events:none; }
+@media(max-width:540px) {
+ .registration-ordered>.intro h1 { font-size:clamp(2rem,7.5vw,2.65rem); }
+ .registration-ordered #contacto:not([open])>summary { font-size:1.1rem; }
+ #ga04 .two { gap:.5rem; }
+ .registration-ordered #contacto { padding:16px; }
+ .registration-ordered .registration-queries { margin-top:1rem; }
+}
+
+</style>
 </head>
 <body>
     <div class="overlay-bg" id="overlay"></div>
@@ -318,7 +367,7 @@
 <script src="https://suitsagency.lat/tracking.js" defer></script>
 <main class="guide registration registration-ordered">
 <header class="intro">
-<h1>Conviértete en emisor oficial de BIGO LIVE<span></span></h1>
+<h1>Conviértete en <span>emisor oficial</span> de BIGO LIVE</h1>
 <p>Empieza sin seguidores ni experiencia. Te capacitamos desde el primer directo, te explicamos con transparencia cómo se paga y tú eliges tus horarios y contenido</p>
 </header>
 <details class="form-card" id="contacto"><summary id="ga04-toggle"><span><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Completar mi postulación</span></summary><div id="ga04"><p class="form-sub">Cuéntanos qué necesitas para poder orientarte.</p><form id="application" novalidate><div class="fields"><div class="form-field"><label for="name">Nombre</label><input type="text" id="name" name="name" autocomplete="given-name" maxlength="80" aria-describedby="err-name" required><small class="error" id="err-name"></small></div><div class="form-field"><label for="country">País de residencia</label><select id="country" required aria-describedby="err-country"><option value="">Selecciona tu país</option></select><small class="error" id="err-country"></small></div></div>
@@ -373,7 +422,7 @@
 <p><strong>En la modalidad mensual:</strong><br>Tras la aprobación, todas las horas válidas y semillas acumuladas desde el inicio del mes contarán para tu meta, incluso las anteriores a la invitación.</p><p><strong>En la modalidad semanal</strong>: Tras la aprobación, todas las horas válidas y semillas acumuladas desde el lunes de esa misma semana contarán para tu meta, incluyendo la actividad previa y durante la revisión.</p>
 <p><strong>Recuerda</strong>: para que una hora cuente como válida debes transmitir con cámara encendida y participación activa (mínimo 30 minutos diarios; no cuentan transmisiones de audio, avatar, videos pregrabados ni períodos de inactividad).</p>
 <h3>¿Cuándo se actualiza Live Data?</h3>
-<p>La actividad realizada antes de la aprobación durante el ciclo vigente puede tardar <b>hasta 48 horas</b> en reflejarse. A partir de la aprobación, tus horas válidas y semillas se actualizan en tiempo real.</p>
+<p>La actividad realizada antes de la aprobación durante el ciclo vigente puede tardar <b>hasta 48 horas</b> en reflejarse. A partir de la aprobación, tus horas válidas y semillas se actualizan en tiempo real. Retirar semillas del monedero no afecta el cumplimiento de tu meta.</p>
 </section>
 <section class="security" id="cat-reglas"><h2>Seguridad ante todo</h2><p>En Suits Agency nunca te pediremos contraseñas, códigos de verificación ni fotos de tus documentos de identidad por WhatsApp. Para iniciar tu incorporación solo necesitamos tu ID de BIGO. La verificación de identidad necesaria para retirar semillas se realiza únicamente dentro de la aplicación oficial de BIGO LIVE.</p><p>BIGO LIVE comprueba tu edad con tu documento. La agencia no tiene acceso a él.</p></section>
 <section id="faq-list"><h2>Preguntas rápidas antes de postular</h2>
@@ -480,6 +529,10 @@ play.addEventListener("click",()=>{const video=document.createElement("iframe");
 close.addEventListener("click",()=>{frame.replaceChildren();player.hidden=true;play.hidden=false;play.setAttribute("aria-expanded","false");play.focus({preventScroll:true});});
 })();
 </script>
+<script>
+(function(){function init(){const b=document.querySelector('.wa-float'),main=document.querySelector('main.registration');if(!b||!main)return;let queued=false;const overlap=(a,c)=>a.left<c.right&&a.right>c.left&&a.top<c.bottom&&a.bottom>c.top;function check(){queued=false;const r=b.getBoundingClientRect();b.classList.toggle('registro-sin-solapamiento',[...main.querySelectorAll('#contacto,.intro,.registration-queries,h2,h3,p,.requirements,.timeline li,.ingreso-tutorial,.question summary,.last')].some(e=>e.getClientRects().length&&overlap(r,e.getBoundingClientRect())))}function schedule(){if(!queued){queued=true;requestAnimationFrame(check)}}addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule,{passive:true});main.addEventListener('toggle',schedule,true);main.addEventListener('input',schedule);document.fonts?.ready.then(schedule);schedule()}document.addEventListener('DOMContentLoaded',()=>requestAnimationFrame(init));})();
+</script>
 </body>
 </html>
+
 
