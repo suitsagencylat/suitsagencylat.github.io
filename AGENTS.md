@@ -22,7 +22,7 @@ Estas instrucciones se aplican a todo el repositorio. Estándar de identidad vis
 
 ## Desarrollo y revisión
 
-- Consultar README y revisar la versión actual antes de editar. Mantener los cambios focalizados y documentar el alcance.
+- Consultar [README.md](README.md) y revisar la versión actual antes de editar. El [historial técnico](docs/HISTORIAL_TECNICO.md) conserva medidas preventivas, no políticas nuevas ni autorización para restaurar decisiones anteriores. Mantener los cambios focalizados y documentar el alcance.
 - Usar HTML semántico, foco visible, etiquetas y controles accesibles. Mantener recursos ligeros y no añadir dependencias innecesarias.
 - Validar en navegador simulado anchos 360, 390, 430, 768 y 1366 px; revisar también texto al 150 % y al 200 %. Comprobar fuentes cargadas, títulos, contraste, menú, acordeones, tablas, pie, botón flotante y ausencia de desbordamientos. Las tablas pueden desplazarse internamente si el contenido lo requiere.
 - Probar enlaces y controles afectados; formularios sin enviar datos reales y calculadoras con valores límite, errores y recuperación. No enviar eventos reales de analítica durante QA.
