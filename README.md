@@ -176,16 +176,23 @@ Otras reglas de vocabulario:
 
 ## Identidad visual
 
+**Estándar vigente desde el 01/01/2027** para piezas nuevas y revisiones autorizadas. La actualización documental no autoriza por sí sola cambiar ni desplegar páginas ya aprobadas.
+
 | Color | Hex | Uso |
 |---|---|---|
-| Negro | `#050505` | Fondo de toda la página |
-| Cian | `#00e8ff` | Color de marca en reposo: bordes, íconos, acentos |
-| Violeta | `#9e00ff` | Color de acción: CTA, hover, badges activos |
-| Plata | `#e0e0e0` | Texto secundario |
+| Violeta corporativo | `#613FDC` (RGB 97, 63, 220) | Botones principales, contornos, gráficos y efectos |
+| Negro profundo | `#050508` | Fondo principal |
+| Blanco | `#FFFFFF` | Texto principal |
+| Cian | `#00D4FF` | Énfasis, enlaces e indicadores |
+| Gris claro | `#E0E0E0` | Texto secundario con contraste suficiente |
 
-**Tipografías:** Bebas Neue (títulos) e Inter (cuerpo).
+**Tipografías:** Oswald Bold (700) para títulos y encabezados; Oswald Medium (500) para títulos secundarios; Inter para textos informativos y subtítulos.
 
-**Regla:** el CTA principal es el único botón sólido de cada página.
+Prioriza una estética moderna, tecnológica, elegante y profesional: jerarquía visual clara, legibilidad, equilibrio, márgenes generosos y decoración moderada. Los colores auxiliares están permitidos cuando tengan una función comunicativa, semántica, ilustrativa o visual específica y mantengan la armonía. No uses amarillo en textos corporativos, excepto para resaltar únicamente la palabra «semillas» en letra pequeña.
+
+**Implementación:** `styles.css` concentra las variables compartidas de color, familias y pesos. Reutiliza los tokens en lugar de copiar valores por página; usa un violeta claro para texto cuando el principal no alcance contraste. El logotipo gráfico se conserva. El CTA principal es el único botón sólido de acción principal: WhatsApp conserva su función y estilo diferenciado.
+
+**Migración progresiva:** algunos HTML incluyen CSS propio o incrustado, y las plantillas de credenciales y publicaciones pueden conservar fuentes y colores anteriores. No migrar estas piezas automáticamente. Revisar, validar e integrar cada página por separado; comprobar especialmente fuentes efectivamente cargadas, navegación fija, formularios, calculadoras y tablas. Consultar [AGENTS.md](AGENTS.md) para el flujo de revisión y publicación.
 
 ---
 
@@ -302,8 +309,7 @@ Van en `clips/`, como `poster-2.webp` a `poster-5.webp`.
 - **1080 × 1920** (9:16), que es la proporción de la tarjeta. Componer
   directo en esa medida: lo que armes es lo que se ve, casi sin recorte.
 - **WebP**, entre 40 y 80 KB.
-- Los colores de las piezas son los dos de la marca y nada más:
-  `#00e8ff` y `#9e00ff`, invertidos entre una pieza y la siguiente.
+- Para piezas nuevas o revisadas, usa los acentos corporativos `#00D4FF` y `#613FDC`, alternados entre tarjetas. Los colores auxiliares funcionales están permitidos según la identidad visual vigente. Conserva las piezas anteriores hasta autorizar su revisión.
 - El velo de la tarjeta es negro al 92% en la franja de abajo, así que
   aplasta lo que haya debajo. El nombre se lee siempre, sea clara u
   oscura la foto.
@@ -445,7 +451,7 @@ deja de coincidir con la que vio antes de postular.
 
 ### La trampa de las tipografías
 
-Si Bebas Neue y Roboto Mono no llegaron a cargar, el canvas dibuja con la
+En la credencial heredada, si Bebas Neue y Roboto Mono no llegaron a cargar, el canvas dibuja con la
 de respaldo **sin avisar** y la credencial sale con otra letra. Por eso la
 página lo detecta y muestra una alerta.
 
@@ -526,7 +532,7 @@ con el título *"Ellos ya dieron el primer paso"*.
 
 Las imágenes que se suben a Instagram, hechas en HTML en vez de en un
 editor gráfico. Se editan como texto y salen siempre con la marca exacta
-del sitio, porque usan los mismos colores y tipografías.
+del sitio. Las plantillas heredadas conservan los recursos de su versión; para nuevas piezas aplica el estándar de identidad visual vigente.
 
 ```
 index.html                        Las tres juntas, para mirarlas de un vistazo
@@ -536,7 +542,7 @@ post-3-pasos.html                 Los tres pasos del registro
 fondo-1080x1350.html              Solo el fondo, para maquetar encima en Canva
 fondo-1080x1920.html              Lo mismo en vertical de historia
 posts.css                         Estilo compartido de todas
-fuentes.css                       Bebas Neue, Inter y Roboto Mono incrustadas
+fuentes.css                       Fuentes incrustadas de la versión heredada (Bebas Neue, Inter y Roboto Mono)
 exportar.py                       Genera los .png
 guia-contenido-instagram.xlsx     Ideas y especificaciones para armar el resto
 ```
