@@ -31,6 +31,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600&family=Roboto+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer">
         <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/identidad-2027.css">
 
     <style>
 .pagos-nuevo{--ancho:900px;min-width:0; text-align:left; color:#fff;}
@@ -103,6 +104,41 @@
  .pay-grid .pay-card ul{margin-bottom:1.5rem}
 }
 </style>
+<style>
+.pagos-nuevo{--ancho:1000px;padding-top:26px;padding-bottom:35px}
+.pay-hero{margin:0 auto 32px;text-align:center;max-width:780px}
+.pay-hero h1{font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(2.1rem,5.5vw,3.65rem);line-height:1.12;letter-spacing:.01em;text-wrap:balance;margin:0 0 18px}
+.pay-hero h1 span{color:#00D4FF}
+.pay-hero p{max-width:650px;margin:0 auto;color:#e4e3ed;font-size:1rem}
+.pay-eyebrow{color:#00D4FF;letter-spacing:.09em}
+.pay-grid{gap:18px;margin-bottom:24px}
+.pay-card,.pay-panel{border-color:rgba(97,63,220,.35);background:#101019;border-radius:20px;padding:clamp(20px,3vw,28px)}
+.pay-grid .monthly{border:1px solid #8c73ef;background:radial-gradient(ellipse at 20% 0%,rgba(97,63,220,.22),transparent 65%),#11101c}
+.pay-grid .weekly{border-color:rgba(97,63,220,.42)}
+.pay-card h2,.pay-panel h2{font-family:Oswald,sans-serif;font-weight:700;letter-spacing:.01em;line-height:1.22}
+.pay-card h2{font-size:clamp(1.6rem,4vw,2rem)}
+.pay-panel h2{font-size:clamp(1.55rem,3vw,1.9rem)}
+.pay-panel h3,.cross-option h3{font-family:Oswald,sans-serif;font-weight:500;font-size:1.22rem;line-height:1.3}
+.pay-kpi,.pay-card.weekly .pay-kpi{font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(2.25rem,5vw,3rem);color:#00D4FF;margin:4px 0 10px}
+.pay-card.weekly h2 i,.pay-card.weekly li a,.pay-rec{color:#00D4FF}
+.pay-card .pay-cta,.pay-grid .monthly .pay-cta,.pay-card.weekly .pay-cta{background:#613FDC;border-color:#613FDC;color:white;border-radius:12px;min-height:48px}
+.pay-card.weekly .pay-cta{background:transparent;border-color:#a58df5}
+.pay-card p,.pay-card li,.pay-panel p,.pay-panel li{color:#E0DFE8}
+.pay-card li i,.pay-card h2 i{color:#00D4FF}
+.pay-rec{margin-bottom:14px;font-size:.84rem}
+.cross-option,.cross-weekly{border-color:rgba(97,63,220,.4);background:rgba(97,63,220,.08);padding:16px}
+.cross-option h3,.cross-weekly h3{color:#00D4FF}
+.pay-linklist{gap:12px 18px}
+.pay-linklist a{min-height:44px}
+.pay-panel{margin-bottom:18px}
+footer{padding-bottom:84px}
+@media(max-width:640px){.pay-grid{gap:18px}.pay-hero{margin-bottom:24px}.pay-grid .pay-card{padding:22px 20px}.pay-card,.pay-panel{padding:20px}.pagos-nuevo{padding-top:18px}.pay-card h2{margin-bottom:10px}.pay-hero p{font-size:.96rem}}
+
+@media(min-width:641px){.pay-card.weekly:before{content:'';display:block;height:calc(.84rem * 1.45 + 14px)}}
+.pay-hero h1 span{white-space:nowrap}
+.wa-float.pay-cta-overlap{visibility:hidden;pointer-events:none}
+
+</style>
 </head>
 <body>
     <div class="overlay-bg" id="overlay"></div>
@@ -129,17 +165,18 @@
 <a href="https://suitsagency.lat/quienes-somos/" class="nav-link" data-page="quienes-somos"><i class="fa-solid fa-circle-info"></i> Quiénes somos</a>
 </nav>
 </header>
-
 <script src="/include.js" defer></script>
+
+
 <script src="/tracking.js" defer></script>
 
 
-    <main class="container pagos-nuevo"><header class="pay-hero"><span class="pay-eyebrow">Remuneración BIGO LIVE · Suits Agency</span><h1>Tabla de pagos de BIGO LIVE semanal y mensual</h1><p>Compara las metas de horas y semillas para emisores oficiales. Elige una modalidad para ver su tabla de pagos y usar la calculadora de remuneración extra.</p></header>
+    <main class="container pagos-nuevo"><header class="pay-hero"><span class="pay-eyebrow">Remuneración BIGO LIVE · Suits Agency</span><h1>Tabla de pagos de <span>BIGO LIVE</span> semanal y mensual</h1><p>Compara las metas de horas y semillas para emisores oficiales. Elige una modalidad para ver su tabla de pagos y usar la calculadora de remuneración extra.</p></header>
 <section class="pay-grid" aria-label="Comparar modalidades de remuneración">
 <article class="pay-card monthly"><div class="pay-rec">Recomendada para empezar</div><h2><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h2><div class="pay-kpi">44 HORAS</div><p>Para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 2.000 semillas por mes</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 2 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Mes calendario; acreditación alrededor del día 5 siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Condiciones de soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/mensual/">Ver tabla mensual <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
-<article class="pay-card weekly"><h2><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h2><ul><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>9 horas válidas por semana para recibir el 100 % de la remuneración de la meta alcanzada</span></li><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 1.000 semillas por semana</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 3 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Lunes a domingo; acreditación el miércoles siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Sin restricción por soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/semanal/">Ver tabla semanal <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
+<article class="pay-card weekly"><h2><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h2><div class="pay-kpi">9 HORAS</div><p>Horas válidas por semana para recibir el 100 % de la remuneración de la meta alcanzada.</p><ul><li><i class="fa-solid fa-seedling" aria-hidden="true"></i><span>Meta mínima: 1.000 semillas por semana</span></li><li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Hasta 3 horas válidas al día</span></li><li><i class="fa-solid fa-calendar" aria-hidden="true"></i><span>Lunes a domingo; acreditación el miércoles siguiente</span></li><li><i class="fa-solid fa-circle-info" aria-hidden="true"></i><a href="#soporte-cruzado">Sin restricción por soporte cruzado</a></li></ul><a class="pay-cta" href="/pagos/semanal/">Ver tabla semanal <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></article>
 </section>
-<section class="pay-panel"><h2>¿Qué opción me conviene?</h2><p><strong>Si estás empezando en BIGO LIVE, nuestra agencia te recomienda comenzar con los pagos mensuales.</strong> Es normal que durante tus primeras transmisiones todavía no recibas suficientes regalos. Esta modalidad te permite acumular semillas durante el mes mientras aprendes a desenvolverte frente a la cámara y construyes tu audiencia.</p><p>Además, durante tu primer mes la remuneración correspondiente a la meta alcanzada es proporcional a las horas válidas de transmisión. Cuando hayas adquirido experiencia y acumules semillas con mayor regularidad, podrás evaluar con tu agente si los pagos semanales se adaptan mejor a ti.</p></section>
+<section class="pay-panel"><h2>¿Qué opción me conviene?</h2><p><strong>Si estás empezando en BIGO LIVE, te recomendamos la modalidad mensual.</strong> Tendrás más tiempo para acumular semillas, ganar experiencia y construir tu audiencia. Además, durante tu primer mes, la remuneración será proporcional a tus horas válidas de transmisión.</p><p>Cuando recibas semillas con mayor regularidad, podrás evaluar con tu agente el cambio a la modalidad semanal.</p></section>
 <section class="pay-panel cross-support" id="soporte-cruzado" aria-labelledby="cross-support-heading"><span class="pay-eyebrow">Entiende tus semillas</span><h2 id="cross-support-heading">¿Qué es el soporte cruzado?</h2><p>Es recibir semillas de otros emisores oficiales de Latinoamérica (LATAM). No se consideran soporte cruzado las semillas recibidas de agentes ni de emisores oficiales de la región de Estados Unidos y Canadá.</p><div class="cross-grid"><div class="cross-option cross-weekly"><h3><i class="fa-solid fa-calendar-week" aria-hidden="true"></i> Pagos semanales</h3><p>Sin restricción por soporte cruzado ni por origen de las semillas.</p></div><div class="cross-option cross-monthly"><h3><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Pagos mensuales</h3><p>Si más del 50 % de las semillas proviene del soporte cruzado, no corresponde la remuneración extra de ese mes.</p></div></div><p class="pay-note">Esta condición afecta la remuneración adicional por metas, no las semillas recibidas en tu monedero.</p></section>
 <section class="pay-panel"><h2>¿Cuánto valen las semillas de BIGO LIVE?</h2><p>210 semillas equivalen aproximadamente a 1 USD en tu monedero: 1.000 semillas son 4,76 USD y 10.000 semillas son 47,62 USD. Ese saldo es distinto de la remuneración adicional por metas que puedes recibir al cumplir las condiciones del programa. Las horas por sí solas no garantizan ingresos.</p><p>Consulta nuestra guía sobre <a href="/cuanto-valen-las-semillas-de-bigo-live/">cuánto valen las semillas de BIGO LIVE</a> para convertir tu saldo a dólares y calcular cuánto te falta para el retiro mínimo.</p><h3>Consulta las tablas y calculadoras</h3><nav class="pay-linklist" aria-label="Accesos directos de pagos"><a id="calculadora" href="/pagos/mensual/#calculadora">Calculadora mensual</a><a id="tabla-pagos" href="/pagos/mensual/#tabla-pagos">Tabla mensual</a><a id="primer-mes" href="/pagos/mensual/#primer-mes">Tu primer mes</a><a id="requisitos-remuneracion" href="/pagos/mensual/#requisitos-remuneracion">Requisitos mensuales</a><a id="valor-semillas" href="/pagos/mensual/#valor-semillas">Valor de las semillas</a><a href="/pagos/semanal/#calculadora">Calculadora semanal</a><a href="/pagos/semanal/#tabla-pagos">Tabla semanal</a></nav></section>
 <section class="pay-panel"><h2>¿Tienes dudas antes de elegir?</h2><p>Revisa el <a href="/soporte/">centro de soporte</a> o conoce nuestro <a href="/registro/">proceso de registro</a>. Si ya perteneces a Suits Agency, tu agente puede orientarte.</p></section></main><script>
@@ -160,5 +197,14 @@
 &copy; 2026 Suits Agency | Agencia oficial BIGO LIVE. | <a href="https://suitsagency.lat/privacidad/" class="footer-link">Privacidad</a>
 </footer>
 
+<script>
+document.addEventListener('DOMContentLoaded',()=>{
+const ctas=[...document.querySelectorAll('.pay-card .pay-cta')];
+function avoidOverlap(){const wa=document.querySelector('.wa-float');if(!wa)return;const a=wa.getBoundingClientRect();wa.classList.toggle('pay-cta-overlap',ctas.some(c=>{const b=c.getBoundingClientRect();return a.left<b.right&&a.right>b.left&&a.top<b.bottom&&a.bottom>b.top}));}
+let pending=false;function queue(){if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;avoidOverlap()})}}
+window.addEventListener('scroll',queue,{passive:true});window.addEventListener('resize',queue);document.fonts.ready.then(queue);queue();
+});
+</script>
 </body>
 </html>
+
