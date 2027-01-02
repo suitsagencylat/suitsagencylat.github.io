@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>¿Cuánto se gana en BIGO LIVE? Tabla mensual y calculadora | Suits Agency</title>
-    <meta name="description" content="¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual, calcula tu remuneración según tus semillas y horas, y entiende cómo funciona tu primer mes.">
+    <meta name="description" content="¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual de pagos y calcula tus ganancias por regalos y el bono extra según tus semillas y horas válidas.">
     <link rel="canonical" href="https://suitsagency.lat/pagos/mensual/">
 
     <!-- Open Graph (WhatsApp, Instagram, Facebook) -->
     <meta property="og:title" content="¿Cuánto se gana en BIGO LIVE? Tabla mensual y calculadora | Suits Agency">
-    <meta property="og:description" content="¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual, calcula tu remuneración según tus semillas y horas, y entiende cómo funciona tu primer mes.">
+    <meta property="og:description" content="¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual de pagos y calcula tus ganancias por regalos y el bono extra según tus semillas y horas válidas.">
     <meta property="og:image" content="https://suitsagency.lat/og-image.png">
     <meta property="og:url" content="https://suitsagency.lat/pagos/mensual/">
     <meta property="og:type" content="website">
@@ -18,7 +18,7 @@
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="¿Cuánto se gana en BIGO LIVE? Tabla mensual y calculadora | Suits Agency">
-    <meta name="twitter:description" content="¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual, calcula tu remuneración según tus semillas y horas, y entiende cómo funciona tu primer mes.">
+    <meta name="twitter:description" content="¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual de pagos y calcula tus ganancias por regalos y el bono extra según tus semillas y horas válidas.">
     <meta name="twitter:image" content="https://suitsagency.lat/og-image.png">
 
     <!-- Favicon -->
@@ -580,7 +580,7 @@
       "@id": "https://suitsagency.lat/pagos/mensual/#webpage",
       "url": "https://suitsagency.lat/pagos/mensual/",
       "name": "Pagos mensuales de BIGO LIVE",
-      "description": "¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual, calcula tu remuneración según tus semillas y horas, y entiende cómo funciona tu primer mes.",
+      "description": "¿Cuánto se gana en BIGO LIVE? Consulta la tabla mensual de pagos y calcula tus ganancias por regalos y el bono extra según tus semillas y horas válidas.",
       "inLanguage": "es",
       "isPartOf": {
         "@id": "https://suitsagency.lat/#website"
@@ -653,6 +653,7 @@ footer{padding-bottom:84px}
 .tope.visible{max-height:180px;overflow-wrap:anywhere}
 </style>
 <link rel="stylesheet" href="/navegacion-2027.css">
+<style>.bono-ejemplo{box-sizing:border-box;margin:16px 0 20px;padding:clamp(14px,3vw,24px);background:#101019;border:1px solid rgba(97,63,220,.65);border-radius:16px;color:#fff}.bono-ejemplo .bono-condiciones{font:500 1rem/1.4 Oswald,sans-serif;color:#00D4FF;margin:0 0 12px}.bono-fila{display:flex;align-items:center;justify-content:space-between;gap:8px 14px;flex-wrap:wrap;padding:11px 0;font-size:1rem;line-height:1.4}.bono-fila strong{font-family:Oswald,sans-serif;font-size:1.35rem;font-weight:700;white-space:nowrap}.bono-destacado strong,.bono-total strong{color:#00D4FF}.bono-total{border-top:1px solid rgba(97,63,220,.6);margin-top:5px;padding-top:14px}.bono-total strong{font-size:1.75rem}.bono-fila strong span{display:inline-block;color:#00D4FF}</style>
 </head>
 <body>
     <div class="overlay-bg" id="overlay"></div>
@@ -769,7 +770,7 @@ footer{padding-bottom:84px}
                     <div class="rec-linea"><span class="et">Horas transmitidas</span><span class="vl" id="calcHorasOut">0 / 44</span></div>
                     <div class="rec-linea" id="calcNivelRow" style="display:none;"><span class="et">Meta alcanzada</span><span class="vl" id="calcNivel">—</span></div>
                     <div class="rec-linea cian"><span class="et">Monedero (regalos)</span><span class="vl" id="calcMonedero">$0</span></div>
-                    <div class="rec-linea cian"><span class="et">Remuneración por meta</span><span class="vl" id="calcRemuneracion">$0</span></div>
+                    <div class="rec-linea cian"><span class="et">Bono extra por meta</span><span class="vl" id="calcRemuneracion">$0</span></div>
 
                     <div class="rec-total">
                         <span class="et">Total del mes</span>
@@ -815,7 +816,7 @@ footer{padding-bottom:84px}
                                 <th scope="col">Meta mensual<br>de semillas</th>
                                 <th scope="col">Valor en<br>monedero USD</th>
                                 <th class="col-mas" aria-hidden="true">+</th>
-                                <th scope="col">Remuneración<br>Bigo Live USD</th>
+                                <th scope="col">Bono extra<br>Bigo Live USD</th>
                                 <th scope="col" class="col-total">Ganancia<br>total USD</th>
                             </tr>
                         </thead>
@@ -1010,26 +1011,33 @@ footer{padding-bottom:84px}
                     <li><b>10.000 semillas:</b> aproximadamente 47,62 USD.</li>
                     <li><b>100.000 semillas:</b> aproximadamente 476,19 USD.</li>
                 </ul>
-                <p>Estos valores corresponden al monedero, antes de posibles costos de retiro. No incluyen la remuneración adicional por alcanzar una meta como emisor oficial.</p>
+                <p>Estos valores corresponden al monedero, antes de posibles costos de retiro. No incluyen el bono extra por alcanzar una meta como emisor oficial.</p>
 
                 <h3>¿Cuánto paga Bigo Live por 10.000 semillas?</h3>
-                <p>En la tabla mensual, 10.000 semillas representan unos 48 USD de monedero. Un emisor oficial que alcanza esa meta y completa las 44 horas requeridas puede sumar 74 USD de remuneración, para un total estimado de <strong>122 USD</strong>. En el <a href="#primer-mes">primer mes</a> y con menos horas, la remuneración se calcula conforme a las <a href="#requisitos-remuneracion">condiciones explicadas abajo</a>.</p>
+                <p>El bono extra por metas puede superar las ganancias obtenidas por los regalos. Completar tu meta de semillas y las horas requeridas te conviene.</p>
+                <div class="bono-ejemplo" aria-label="Ejemplo de ganancias con 10.000 semillas y 44 horas válidas al mes">
+                  <p class="bono-condiciones">10.000 semillas · 44 horas válidas</p>
+                  <div class="bono-fila"><span>Ganancias por regalos</span><strong>48 USD</strong></div>
+                  <div class="bono-fila bono-destacado"><span>Bono extra por metas</span><strong>74 USD <span aria-hidden="true">↑</span></strong></div>
+                  <div class="bono-fila bono-total"><span>Ganancia total estimada</span><strong>122 USD <span aria-hidden="true">↗</span></strong></div>
+                </div>
+                <p>En el <a href="#primer-mes">primer mes</a> y con menos horas, el bono extra se calcula conforme a las <a href="#requisitos-remuneracion">condiciones explicadas abajo</a>. BIGO LIVE valida el importe final.</p>
 
-                <h3>¿Bigo Live paga por transmitir?</h3>
-                <p>Las horas por sí solas no garantizan ingresos. Los regalos aportan semillas al monedero y los emisores oficiales pueden recibir remuneración adicional al alcanzar una meta y cumplir las condiciones aplicables. Bigo Live valida el importe final y paga directamente al emisor.</p>
+                <h3>¿BIGO LIVE paga por horas de transmisión?</h3>
+                <p>BIGO LIVE no ofrece un sueldo fijo por hora de transmisión. Los regalos aportan semillas al monedero y, como emisor oficial, puedes recibir un bono extra además de esas ganancias al alcanzar una meta de semillas y cumplir las condiciones de horas válidas. Bigo Live valida el importe final y paga directamente al emisor.</p>
                 <p>Si quieres aprender <a href="/como-ganar-dinero-en-bigo-live/">cómo ganar dinero en Bigo Live desde casa</a>, consulta la guía del blog. También puedes ver <a href="https://suitsagency.lat/registro/">cómo postularte gratis como emisor oficial</a> con Suits Agency o revisar los <a href="https://suitsagency.lat/academia/">tutoriales de la academia</a>.</p>
                 <p class="revision">Valores referenciales basados en la tabla mensual de esta página. Revisión del contenido: <time datetime="2026-12-22">22 de diciembre de 2026</time>.</p>
             </article>
 
             <article class="bloque">
-                <h3 id="requisitos-remuneracion"><i class="fa-solid fa-list-check"></i> ¿Cómo se calcula la remuneración extra?</h3>
-                <p>Primero, alcanza una meta mensual de semillas. La primera es de <strong>2.000 semillas</strong>. Tus horas válidas determinan qué porcentaje de la remuneración extra te corresponde.</p>
-                <p><strong>En tu primer mes como emisor nuevo</strong>, BIGO LIVE calcula tu remuneración en proporción a las horas válidas que completes de las 44, hasta el 100 %. Puedes proponerte llegar a 20 horas y recibir un pago proporcional incluso si haces menos.</p>
+                <h3 id="requisitos-remuneracion"><i class="fa-solid fa-list-check"></i> ¿Cómo se calcula el bono extra?</h3>
+                <p>Primero, alcanza una meta mensual de semillas. La primera es de <strong>2.000 semillas</strong>. Tus horas válidas determinan qué porcentaje del bono extra te corresponde.</p>
+                <p><strong>En tu primer mes como emisor nuevo</strong>, BIGO LIVE calcula tu bono extra en proporción a las horas válidas que completes de las 44, hasta el 100 %. Puedes proponerte llegar a 20 horas y recibir un pago proporcional incluso si haces menos.</p>
                 <p><strong>A partir del segundo mes</strong>, se aplican estos porcentajes.</p>
                 <ul class="escala">
-                    <li><span class="e-ok">44 horas o más</span> · 100 % de la remuneración extra</li>
+                    <li><span class="e-ok">44 horas o más</span> · 100 % del bono extra</li>
                     <li><span class="e-med">De 20 a menos de 44 horas</span> · 50 %</li>
-                    <li><span class="e-no">Menos de 20 horas</span> · Sin remuneración extra</li>
+                    <li><span class="e-no">Menos de 20 horas</span> · Sin bono extra</li>
                 </ul>
                 <p class="buena">Tus horas no afectan las semillas que recibes en tu monedero.</p>
                 <p class="clave"><i class="fa-solid fa-clock"></i> <strong>Las horas no se recuperan.</strong> Las semillas pueden llegar en cualquier momento del mes: un solo regalo grande te acerca a la meta. Una hora que no transmitiste, en cambio, no la recuperas nunca. Es la parte que depende solo de ti, y por eso es la que hay que cuidar.</p>
@@ -1037,7 +1045,7 @@ footer{padding-bottom:84px}
 
             <article class="bloque destacado">
                 <h3 id="primer-mes"><i class="fa-solid fa-seedling"></i> ¿Recién empiezas? Tu primer mes es distinto</h3>
-                <p>Si empiezas a mitad de mes y alcanzas una meta de semillas, también puedes recibir una remuneración <strong>proporcional</strong>.</p>
+                <p>Si empiezas a mitad de mes y alcanzas una meta de semillas, también puedes recibir un bono extra <strong>proporcional</strong>.</p>
 
                 <p class="sub"><strong>¿Qué quiere decir proporcional?</strong> Que cobras el mismo porcentaje de horas que hiciste. Las 44 horas son el 100% del mes: con 22 horas cobras el 50%, con 29 horas el 66% y con 36 horas el 82%.</p>
 
@@ -1106,7 +1114,7 @@ footer{padding-bottom:84px}
         // ============================================
         // Tabla oficial completa (24 niveles)
         // Monedero = semillas / 210, redondeado
-        // Remuneración = tabla oficial Bigo Live LATAM (Marzo 2026)
+        // Bono extra = tabla oficial Bigo Live LATAM (Marzo 2026)
         // ============================================
         const tiers = [
             { nivel: "e",   semillas: 2000,     monedero: 10,    remuneracion: 14,     total: 24 },
@@ -1392,19 +1400,19 @@ footer{padding-bottom:84px}
             const remuneracionVisible = Math.round(remuneracion);
 
             if (!tramo.califica) {
-                sello.textContent = 'Sin remuneración';
+                sello.textContent = 'Sin bono extra';
                 sello.classList.add('nulo');
                 motivo.classList.add('malo');
                 motivo.textContent = 'No alcanzaste la meta mínima de la tabla, que son 2.000 semillas. '
                     + 'Las semillas de tu monedero siguen siendo tuyas y puedes retirarlas.';
             } else if (remuneracionVisible === 0) {
-                sello.textContent = 'Sin remuneración';
+                sello.textContent = 'Sin bono extra';
                 sello.classList.add('nulo');
                 motivo.classList.add('malo');
                 motivo.textContent = primerMes
                     ? 'Cumpliste la meta de semillas, pero no registraste horas de transmisión. '
-                      + 'En tu primer mes el pago es proporcional a las horas, así que sin horas no hay remuneración.'
-                    : 'Cumpliste la meta de semillas, pero desde el segundo mes necesitas al menos 20 horas válidas para recibir remuneración extra. '
+                      + 'En tu primer mes el pago es proporcional a las horas, así que sin horas no hay bono extra.'
+                    : 'Cumpliste la meta de semillas, pero desde el segundo mes necesitas al menos 20 horas válidas para recibir un bono extra. '
                       + 'Las horas son la condición que no se puede compensar con semillas.';
             } else if (primerMes && horas < 44) {
                 const pct = Math.round(Math.min(horas / 44, 1) * 100);
@@ -1426,7 +1434,7 @@ footer{padding-bottom:84px}
                 sello.textContent = 'Pagado';
                 motivo.classList.add('bueno');
                 motivo.textContent = 'Cumpliste el requisito de horas y tu meta de semillas. '
-                    + 'Se paga el 100% de la remuneración.';
+                    + 'Se paga el 100% del bono extra.';
             }
 
             // ============================================
@@ -1459,7 +1467,7 @@ footer{padding-bottom:84px}
                     consejo = {
                         tono: faltanSem <= 200 ? 'urgente' : 'normal', icono: 'fa-seedling',
                         texto: 'Te faltan <b>' + nSem(faltanSem) + ' semillas</b> para llegar a la meta mínima '
-                             + 'de ' + nSem(tiers[0].semillas) + ' y empezar a cobrar remuneración.'
+                             + 'de ' + nSem(tiers[0].semillas) + ' y empezar a cobrar bono extra.'
                     };
                 }
 
@@ -1512,7 +1520,7 @@ footer{padding-bottom:84px}
             const noteEl = document.getElementById('calcNote');
             if (selectedCurrency === 'USD') {
                 convertedRow.style.display = 'none';
-                noteEl.textContent = 'Cálculo estimado según la tabla oficial vigente. La remuneración final la valida Bigo Live.';
+                noteEl.textContent = 'Cálculo estimado según la tabla oficial vigente. El bono extra final lo valida Bigo Live.';
             } else {
                 const tasas = await obtenerTasas();
                 const tasa = tasas ? tasas[selectedCurrency] : null;
@@ -1572,7 +1580,7 @@ footer{padding-bottom:84px}
 <footer>
 <img src="https://suitsagency.lat/dino.png" alt="Bigo Dino" class="dino-mascot">
 
-&copy; 2026 Suits Agency | Datos oficiales de remuneración Bigo Live. | <a href="https://suitsagency.lat/privacidad/" class="footer-link">Privacidad</a>
+&copy; 2026 Suits Agency | Datos oficiales de pagos de BIGO LIVE. | <a href="https://suitsagency.lat/privacidad/" class="footer-link">Privacidad</a>
 </footer>
 
 </body>
