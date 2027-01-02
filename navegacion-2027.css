@@ -1,0 +1,49 @@
+/* Suits — navegación principal y redes públicas, compartidas. */
+header.main-header {position:fixed!important; inset:0 0 auto!important; width:100%!important;height:64px!important; box-sizing:border-box; display:flex!important; align-items:center!important; justify-content:space-between!important; gap:8px!important; padding:0 4%!important; background:rgba(5,5,8,.98)!important; border:0!important; border-bottom:1px solid rgba(97,63,220,.24)!important; z-index:10000!important; backdrop-filter:blur(15px);}
+header.main-header .header-logo{min-width:0;display:flex!important;align-items:center!important;gap:10px!important; text-decoration:none!important; flex:0 1 auto;}
+header.main-header .header-logo img{height:32px!important;width:auto!important;max-width:44px;flex-shrink:0;object-fit:contain;filter:drop-shadow(0 0 12px rgba(0,212,255,.4));}
+header.main-header .logo-text-group{position:relative;display:flex;flex-direction:column;align-items:center;min-width:0;}
+header.main-header .logo-title{color:#00D4FF!important;font-family:Oswald,sans-serif!important;font-weight:700!important;font-size:clamp(1rem,4.1vw,1.4rem)!important;line-height:1.15!important;letter-spacing:.08em!important;white-space:nowrap;text-shadow:0 0 6px rgba(0,212,255,.5);}
+header.main-header .leyenda{position:static!important;transform:none!important;margin-top:3px;color:rgba(255,255,255,.68)!important;font:600 clamp(.43rem,1.6vw,.55rem)/1.2 Inter,sans-serif!important;letter-spacing:0!important;text-transform:uppercase;white-space:nowrap;}
+header.main-header .menu-toggle{display:grid!important;place-items:center!important;width:44px!important;height:44px!important;flex-shrink:0;cursor:pointer;color:#fff!important;font-size:1.8rem!important;z-index:10002;}
+header.main-header #mainNav{box-sizing:border-box;position:fixed!important;inset:0 0 auto auto!important;width:75%!important;height:100vh!important;height:100dvh!important;margin:0!important;max-width:none!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;overflow:auto!important;gap:clamp(14px,3vh,28px)!important;padding:80px 16px 28px!important;transform:translateX(100%);visibility:hidden;background:radial-gradient(85% 50% at 100% 0%,rgba(97,63,220,.16),transparent 70%),rgba(5,5,8,.92)!important;border-left:1px solid rgba(97,63,220,.18);box-shadow:-24px 0 60px rgba(0,0,0,.5);transition:transform .3s ease,visibility .3s;z-index:10001;}
+header.main-header #mainNav.active{transform:translateX(0);visibility:visible;}
+header.main-header #mainNav .nav-link{box-sizing:border-box;display:flex!important;align-items:center!important;gap:15px!important;max-width:100%!important;min-height:44px;flex-shrink:0;overflow-wrap:anywhere;text-decoration:none!important;color:#eee!important;font:600 1.1rem/1.3 Inter,sans-serif!important;letter-spacing:.07em!important;text-transform:uppercase!important;padding:0!important;}
+header.main-header #mainNav .nav-link.active{color:#00D4FF!important;}
+#overlay.overlay-bg{position:fixed;inset:0;background:rgba(5,5,8,.6);backdrop-filter:blur(6px);display:none;z-index:9999;}
+#overlay.overlay-bg.active{display:block;}
+section.social-section.suits-social{box-sizing:border-box;width:100%;max-width:none;margin:0!important;padding:36px 16px 20px!important;text-align:center!important;position:relative;z-index:1;}
+section.suits-social h2{margin:0 0 18px!important;color:white!important;text-align:center!important;font:700 clamp(1.75rem,5vw,2.25rem)/1.2 Oswald,sans-serif!important;letter-spacing:.025em!important;}
+section.suits-social .social-icons{display:flex!important;justify-content:center!important;flex-wrap:wrap!important;gap:15px!important;}
+section.suits-social a.social-link{box-sizing:border-box;display:grid!important;place-items:center!important;flex:0 0 48px;width:48px!important;height:48px!important;padding:0!important;border-radius:50%!important;border:1px solid rgba(97,63,220,.6)!important;background:rgba(255,255,255,.045)!important;text-decoration:none!important;color:#00D4FF!important;font-size:1.4rem!important;line-height:1!important;}
+section.suits-social a.social-link:hover{border-color:#00D4FF!important;background:rgba(0,212,255,.1)!important;}
+header.main-header :focus-visible,section.suits-social :focus-visible{outline:2px solid #00D4FF!important;outline-offset:3px;}
+body.suits-chrome-offset{padding-top:69px!important;}
+@media(max-width:400px){header.main-header .header-logo{gap:7px!important;}header.main-header .logo-title{font-size:clamp(.9rem,4vw,1.2rem)!important;}header.main-header .leyenda{font-size:clamp(.4rem,1.6vw,.51rem)!important;}}
+
+@media(max-width:620px){header.main-header #mainNav{width:min(88%,420px)!important;}}
+
+/* Escala tipográfica común · 02/01/2027 */
+:root{
+  --suits-text:1rem;
+  --suits-highlight:1.125rem;
+  --suits-subtitle:1.375rem;
+  --suits-note:.8125rem;
+  --suits-line:1.6;
+}
+body{font-size:var(--suits-text)!important;line-height:var(--suits-line);}
+body :is(p,article li,main li,.datos li,.escala li,blockquote,summary,dt,dd){font-size:var(--suits-text)!important;line-height:var(--suits-line)!important;}
+body :is(h2,h3,h4):not(.msg-grande){font-size:var(--suits-subtitle)!important;line-height:1.25!important;}
+@media(max-width:767px){
+  body h1:not(.error-title){font-size:clamp(2rem,9vw,2.25rem)!important;line-height:1.15!important;overflow-wrap:break-word;}
+  body :is(h2,h3,h4):not(.msg-grande){font-size:var(--suits-subtitle)!important;line-height:1.25!important;overflow-wrap:break-word;}
+  body section.suits-social h2{font-size:var(--suits-subtitle)!important;}
+}
+body :is(.escala li,.bono-fila,.lead,.lede,.hero-brand p,.guia-bajada){font-size:var(--suits-highlight)!important;line-height:1.5!important;}
+body :is(p.revision,.revision,.fuente,.meta,.actualizado,.niveles-nota,.pay-note,.compare-note,.form-legal,.guide-reference,.calc-note,.rec-pie,.tope,.note,.small,.muted,small,footer,footer p,.weekly-key-note,.error,.calc-warning){font-size:var(--suits-note)!important;line-height:1.5!important;}
+body :is(input:not([type=checkbox]):not([type=radio]),textarea,select){font-size:var(--suits-text)!important;}
+body :is(form label,.form-card label){font-size:var(--suits-text)!important;line-height:1.5;}
+body table th{font-size:var(--suits-note)!important;line-height:1.35;}
+body table td{font-size:.9375rem!important;line-height:1.4;}
+/* Las teclas, cifras de la calculadora y logotipo mantienen su jerarquía propia. */
+body :is(#paymentTable th,.cobro-pais th){overflow-wrap:normal;}
