@@ -22,3 +22,28 @@ body.suits-chrome-offset{padding-top:69px!important;}
 @media(max-width:400px){header.main-header .header-logo{gap:7px!important;}header.main-header .logo-title{font-size:clamp(.9rem,4vw,1.2rem)!important;}header.main-header .leyenda{font-size:clamp(.4rem,1.6vw,.51rem)!important;}}
 
 @media(max-width:620px){header.main-header #mainNav{width:min(88%,420px)!important;}}
+
+/* Escala tipográfica común · 02/01/2027 */
+:root{
+  --suits-text:1rem;
+  --suits-highlight:1.125rem;
+  --suits-subtitle:1.375rem;
+  --suits-note:.8125rem;
+  --suits-line:1.6;
+}
+body{font-size:var(--suits-text)!important;line-height:var(--suits-line);}
+body :is(p,article li,main li,.datos li,.escala li,blockquote,summary,dt,dd){font-size:var(--suits-text)!important;line-height:var(--suits-line)!important;}
+body :is(h2,h3,h4):not(.msg-grande){font-size:var(--suits-subtitle)!important;line-height:1.25!important;}
+@media(max-width:767px){
+  body h1:not(.error-title){font-size:clamp(2rem,9vw,2.25rem)!important;line-height:1.15!important;overflow-wrap:break-word;}
+  body :is(h2,h3,h4):not(.msg-grande){font-size:var(--suits-subtitle)!important;line-height:1.25!important;overflow-wrap:break-word;}
+  body section.suits-social h2{font-size:var(--suits-subtitle)!important;}
+}
+body :is(.escala li,.bono-fila,.lead,.lede,.hero-brand p,.guia-bajada){font-size:var(--suits-highlight)!important;line-height:1.5!important;}
+body :is(.revision,.fuente,.meta,.actualizado,.niveles-nota,.pay-note,.compare-note,.form-legal,.guide-reference,.calc-note,.rec-pie,.tope,.note,.small,.muted,small,footer,footer p,.weekly-key-note,.error,.calc-warning){font-size:var(--suits-note)!important;line-height:1.5!important;}
+body :is(input:not([type=checkbox]):not([type=radio]),textarea,select){font-size:var(--suits-text)!important;}
+body :is(form label,.form-card label){font-size:var(--suits-text)!important;line-height:1.5;}
+body table th{font-size:var(--suits-note)!important;line-height:1.35;}
+body table td{font-size:.9375rem!important;line-height:1.4;}
+/* Las teclas, cifras de la calculadora y logotipo mantienen su jerarquía propia. */
+body :is(#paymentTable th,.cobro-pais th){overflow-wrap:normal;}
