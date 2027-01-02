@@ -32,7 +32,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer">
         <link rel="stylesheet" href="/styles.css">
 
-    <style>
+    <link rel="stylesheet" href="/identidad-2027.css">
+<style>
 
         .container { --ancho: 900px; }  /* la tabla necesita ancho */
 
@@ -620,6 +621,36 @@ header.suits-cycle h1{margin:0;color:white;font-family:var(--font-display,'Bebas
 .suits-cycle h1 span,.suits-cycle .cycle-range{color:var(--accent-blue,#00e5ff)}
 .suits-cycle .cycle-range{display:flex;justify-content:center;align-items:center;gap:.5rem;margin:1.15rem 0;font-size:clamp(.93rem,4vw,1.1rem);font-weight:700;text-wrap:balance}
 header.suits-cycle p{margin:0 auto;font-size:1rem;line-height:1.55;color:#cccbd2;text-wrap:pretty}
+</style>
+<style>
+/* Migración visual mensual 2027: sin cambios en cálculos. */
+header.suits-cycle h1{font-family:Oswald,sans-serif;font-weight:700;font-size:clamp(2rem,6vw,3.65rem);line-height:1.15;letter-spacing:.01em;text-wrap:balance}
+header.suits-cycle p{max-width:650px;color:#E0DFE8}
+.aparato{border-color:rgba(97,63,220,.55);background:linear-gradient(180deg,#1b182b,#101019);box-sizing:border-box;width:100%}
+.ap-cab h2,.tabla-cab h2,.bloque h3,.bloque.respuestas-pagos h2{font-family:Oswald,sans-serif;font-weight:700;line-height:1.25;letter-spacing:.01em}
+.ap-cab h2{font-size:1.45rem}.tabla-cab h2{font-size:clamp(1.4rem,4vw,2rem)}
+.bloque h3,.bloque.respuestas-pagos h2{font-size:1.4rem}
+.calc-btn{background:#613FDC;min-height:48px}
+.calc-toggle,.bloque .aviso{background:rgba(97,63,220,.12);border-color:rgba(97,63,220,.45)}
+.sello-horas{background:rgba(97,63,220,.16);border-color:#613FDC;color:#00D4FF}
+.bloque,.bloque.destacado{background:#101019;border-color:rgba(97,63,220,.35);padding:clamp(18px,3vw,28px)}
+.bloque p,.datos li,.escala li{color:#E0DFE8;opacity:1}
+.bloque .clave,.motivo.bueno,.motivo.medio{border:0;border-left:3px solid #00D4FF;background:rgba(0,212,255,.06)}
+.motivo.bueno,.motivo.medio{color:#E0DFE8}
+.table-wrapper{border-color:rgba(97,63,220,.45);max-width:100%}
+#paymentTable th.col-total{background:rgba(97,63,220,.22)}
+.tabla-cab{flex-wrap:wrap}.tabla-cab>div{min-width:0}
+.teclado{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tecla.util{letter-spacing:0;overflow-wrap:anywhere;min-height:44px}
+.campo,.rec-linea,.rec-total,.rec-cab{flex-wrap:wrap;gap:8px}
+.campo .vl,.rec-linea .vl,.rec-total .vl{max-width:100%;overflow-wrap:anywhere;white-space:normal}
+.calc-sub,.niveles-nota,.rec-pie{color:#bfcada}
+.reglas-pago{width:100%;max-width:900px;box-sizing:border-box;margin-inline:auto}
+.cobro-pais{min-width:340px}.tabla-scroll{max-width:100%}
+footer{padding-bottom:84px}
+@media(max-width:430px){.aparato{padding-inline:12px}.ranura{margin-inline:-12px}.teclado{gap:6px}.tecla.util{font-size:.65rem}.tabla-cab h2{font-size:1.4rem}}
+
+.tope.visible{max-height:180px;overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -1229,6 +1260,9 @@ header.suits-cycle p{margin:0 auto;font-size:1rem;line-height:1.55;color:#cccbd2
         const TOPE_SEMILLAS = 15000000;
 
         const entrada = { semillas: '', horas: '', campo: 'semillas' };
+        const entradaInvalida = { semillas: '', horas: '' };
+        function errorEntrada() { return entradaInvalida.semillas || entradaInvalida.horas; }
+        function corregirEntrada(campo) { entradaInvalida[campo] = ''; if (!errorEntrada()) avisoTope.classList.remove('visible'); }
 
         const verSemillas = document.getElementById('verSemillas');
         const verHoras    = document.getElementById('verHoras');
@@ -1253,7 +1287,7 @@ header.suits-cycle p{margin:0 auto;font-size:1rem;line-height:1.55;color:#cccbd2
             avisoTope.textContent = texto;
             avisoTope.classList.add('visible');
             clearTimeout(avisar.t);
-            avisar.t = setTimeout(() => avisoTope.classList.remove('visible'), 2600);
+            if (!errorEntrada()) avisar.t = setTimeout(() => avisoTope.classList.remove('visible'), 2600);
         }
 
         function elegirCampo(c) { entrada.campo = c; pintarVisor(); }
@@ -1271,23 +1305,26 @@ header.suits-cycle p{margin:0 auto;font-size:1rem;line-height:1.55;color:#cccbd2
 
                     if (valor > tope) {
                         // No se completa el maximo: la tecla simplemente no entra.
-                        avisar(entrada.campo === 'horas'
+                        entradaInvalida[entrada.campo] = entrada.campo === 'horas'
                             ? 'Máximo 62 horas en un mes.'
-                            : 'La tabla oficial llega hasta 15.000.000 de semillas.');
+                            : 'La tabla oficial llega hasta 15.000.000 de semillas.';
+                        const hoja = document.getElementById('calcResult');
+                        hoja.classList.remove('fuera'); hoja.parentElement.classList.remove('abierta');
+                        avisar(entradaInvalida[entrada.campo]);
                     } else {
-                        entrada[entrada.campo] = propuesto;
+                        entrada[entrada.campo] = propuesto; corregirEntrada(entrada.campo);
                     }
                 } else if (accion === 'borrar') {
-                    entrada[entrada.campo] = entrada[entrada.campo].slice(0, -1);
+                    entrada[entrada.campo] = entrada[entrada.campo].slice(0, -1); corregirEntrada(entrada.campo);
                 } else if (accion === 'limpiar') {
-                    entrada.semillas = ''; entrada.horas = '';
+                    entrada.semillas = ''; entrada.horas = ''; corregirEntrada('semillas'); corregirEntrada('horas');
                     const hoja = document.getElementById('calcResult');
                     hoja.classList.remove('fuera');
                     hoja.parentElement.classList.remove('abierta');
                 } else if (accion === 'cambiar') {
                     elegirCampo(entrada.campo === 'semillas' ? 'horas' : 'semillas');
                 } else if (accion === 'ejemplo') {
-                    entrada.semillas = '10000'; entrada.horas = '44';
+                    entrada.semillas = '10000'; entrada.horas = '44'; corregirEntrada('semillas'); corregirEntrada('horas');
                 }
                 pintarVisor();
             });
@@ -1300,6 +1337,7 @@ header.suits-cycle p{margin:0 auto;font-size:1rem;line-height:1.55;color:#cccbd2
         // ============================================
         const calcBtn = document.getElementById('calcBtn');
         calcBtn.addEventListener('click', async () => {
+            if (errorEntrada()) { avisar(errorEntrada() + ' Corrige el dato antes de calcular.'); return; }
             const semillas = parseFloat(document.getElementById('calcSemillas').value) || 0;
             const horas = parseFloat(document.getElementById('calcHoras').value) || 0;
             const primerMes = document.getElementById('calcPrimerMes').checked;
