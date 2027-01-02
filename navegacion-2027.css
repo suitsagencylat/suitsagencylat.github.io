@@ -40,7 +40,7 @@ body :is(h2,h3,h4):not(.msg-grande){font-size:var(--suits-subtitle)!important;li
   body section.suits-social h2{font-size:var(--suits-subtitle)!important;}
 }
 body :is(.escala li,.bono-fila,.lead,.lede,.hero-brand p,.guia-bajada){font-size:var(--suits-highlight)!important;line-height:1.5!important;}
-body :is(.revision,.fuente,.meta,.actualizado,.niveles-nota,.pay-note,.compare-note,.form-legal,.guide-reference,.calc-note,.rec-pie,.tope,.note,.small,.muted,small,footer,footer p,.weekly-key-note,.error,.calc-warning){font-size:var(--suits-note)!important;line-height:1.5!important;}
+body :is(p.revision,.revision,.fuente,.meta,.actualizado,.niveles-nota,.pay-note,.compare-note,.form-legal,.guide-reference,.calc-note,.rec-pie,.tope,.note,.small,.muted,small,footer,footer p,.weekly-key-note,.error,.calc-warning){font-size:var(--suits-note)!important;line-height:1.5!important;}
 body :is(input:not([type=checkbox]):not([type=radio]),textarea,select){font-size:var(--suits-text)!important;}
 body :is(form label,.form-card label){font-size:var(--suits-text)!important;line-height:1.5;}
 body table th{font-size:var(--suits-note)!important;line-height:1.35;}
