@@ -1,3 +1,9 @@
+/* Identidad visual Suits Agency · 01/01/2027.
+   Oswald e Inter son las familias aprobadas para la web.
+   Mantener @import antes de las reglas CSS; no eliminar las fuentes locales
+   de plantillas heredadas hasta completar su revisión por separado. */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600;700&display=swap');
+
 /* ================================================================
    REGLA BASE — no tocar.
    Hace que el padding y el borde de un elemento se cuenten DENTRO
@@ -17,7 +23,7 @@ html, body {
     /* Fondo de marca y sus superficies.
        Todo negro del sitio sale de acá: si hay que ajustar el tono,
        se toca una sola vez. Van de la mas hundida a la mas elevada. */
-    --bg-color: #050505;          /* fondo general */
+    --bg-color: #050508;          /* fondo general */
     --sup-hundida: #04070a;       /* visor de la calculadora */
     --sup-ranura: #0a0a0d;        /* boca de la impresora */
     --sup-base: #0a0a0c;          /* columna fija de la tabla */
@@ -32,22 +38,26 @@ html, body {
     --sup-cian-fuerte: #06222a;   /* fila que coincide con tu meta */
 
     /* Derivados del violeta y grises de texto */
-    --violeta-claro: #c98bff;     /* violeta legible sobre negro */
-    --violeta-brillo: #c04bff;    /* violeta del degradado de los botones */
+    --violeta-claro: #B9A9FF;     /* violeta legible sobre negro */
+    --violeta-brillo: #5634C9;    /* violeta del degradado de los botones */
     --gris-texto: #888888;        /* texto secundario */
     --rojo-error: #ff5050;        /* solo errores de formulario */
-    --accent-blue: #00e8ff;
-    --accent-violet: #9e00ff;
+    --accent-blue: #00D4FF;
+    --accent-violet: #613FDC;
     --silver: #e0e0e0;
     --card-bg: rgba(255, 255, 255, 0.02);
     --glass-border: rgba(255, 255, 255, 0.1);
-    --font-display: 'Bebas Neue', sans-serif;
+    --font-display: 'Oswald', sans-serif;
+    --font-secondary: 'Oswald', sans-serif;
+    --weight-display: 700;
+    --weight-secondary: 500;
+    --text-primary: #FFFFFF;
     --font-clean: 'Inter', sans-serif;
 }
 
 body {
     background-color: var(--bg-color);
-    color: #ffffff;
+    color: var(--text-primary);
     font-family: var(--font-clean);
     margin: 0;
     min-height: 100vh;
@@ -65,14 +75,15 @@ body::before {
     background-position: center center;
     background-size: cover;
     background-attachment: fixed;
-    opacity: 0.22;
+    opacity: .16;
+    filter: hue-rotate(-15deg);
     z-index: -1;
 }
 
 header.main-header {
     position: fixed;
     top: 0; left: 0; width: 100%; height: 64px;
-    background: rgba(5, 5, 5, 0.98);
+    background: rgba(5, 5, 8, 0.98);
     backdrop-filter: blur(15px);
     border-bottom: 1px solid var(--glass-border);
     transition: background .35s ease, border-color .35s ease;
@@ -89,7 +100,7 @@ header.main-header {
     top: 64px;
     left: 0;
     width: 100%;
-    background: rgba(5, 5, 5, 0.95);
+    background: rgba(5, 5, 8, 0.95);
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
     overflow: hidden;
     padding: 6px 0;
@@ -128,7 +139,7 @@ header.main-header {
 .header-logo img {
     height: 36px;
     width: auto;
-    filter: drop-shadow(0 0 12px rgba(0, 232, 255, 0.4));
+    filter: drop-shadow(0 0 12px rgba(0, 212, 255, 0.4));
 }
 
 .logo-text-group {
@@ -140,15 +151,15 @@ header.main-header {
 }
 
 .header-logo .logo-title {
-    font-family: var(--font-display);
+    font-family: var(--font-display); font-weight: var(--weight-display);
     font-size: 1.4rem;
     margin: 0;
     line-height: 1;
-    letter-spacing: 5px;
+    letter-spacing: .10em;
     color: var(--accent-blue);
     text-shadow:
-        0 0 6px rgba(0, 232, 255, 0.5),
-        0 0 15px rgba(0, 232, 255, 0.25);
+        0 0 6px rgba(0, 212, 255, 0.5),
+        0 0 15px rgba(0, 212, 255, 0.25);
 }
 
 .header-logo .leyenda {
@@ -175,8 +186,8 @@ header.main-header {
     /* Vidrio traslúcido con un solo halo lila arriba a la derecha,
        sobre el negro de la marca. */
     background:
-        radial-gradient(85% 50% at 100% 0%, rgba(158, 0, 255, .16), transparent 70%),
-        rgba(5, 5, 5, .82);
+        radial-gradient(85% 50% at 100% 0%, rgba(97, 63, 220, .16), transparent 70%),
+        rgba(5, 5, 8, .82);
     backdrop-filter: blur(24px) saturate(1.1);
     -webkit-backdrop-filter: blur(24px) saturate(1.1);
     display: flex;
@@ -186,7 +197,7 @@ header.main-header {
     gap: 35px;
     transition: transform 0.4s ease-in-out, visibility 0.4s;
     z-index: 10001;
-    border-left: 1px solid rgba(158, 0, 255, .18);
+    border-left: 1px solid rgba(97, 63, 220, .18);
     box-shadow: -24px 0 60px rgba(0, 0, 0, .5);
 }
 
@@ -194,7 +205,7 @@ header.main-header {
 .nav-link { text-decoration: none; color: #eee; font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px; display: flex; align-items: center; gap: 15px; }
 .nav-link.active { color: var(--accent-blue); }
 
-.overlay-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(5,5,5,0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: none; z-index: 9999; }
+.overlay-bg { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(5, 5, 8,0.6); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); display: none; z-index: 9999; }
 .overlay-bg.active { display: block; }
 
 /* Mascota Bigo Dino: viene inyectada por header.html en TODAS las páginas,
@@ -207,7 +218,7 @@ header.main-header {
     width: 80px;
     height: auto;
     margin: 0 0 12px;
-    filter: drop-shadow(0 0 16px rgba(0, 232, 255, 0.3));
+    filter: drop-shadow(0 0 16px rgba(0, 212, 255, 0.3));
     animation: dino-float 3.5s ease-in-out infinite;
     pointer-events: none;
 }
@@ -264,7 +275,7 @@ header.main-header {
     border: 1px solid var(--glass-border);
     margin: 20px auto 30px;
     background: transparent;
-    box-shadow: 0 0 25px rgba(0, 232, 255, 0.15);
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.15);
 }
 
 .slide {
@@ -325,7 +336,7 @@ header.main-header {
 }
 
 .cta-main:hover,
-.cred-cta:hover { box-shadow: 0 0 25px rgba(158, 0, 255, .5); color: #fff; }
+.cred-cta:hover { box-shadow: 0 0 25px rgba(97, 63, 220, .5); color: #fff; }
 
 .nav-grid {
     display: grid;
@@ -351,7 +362,7 @@ header.main-header {
 .nav-card:hover {
     transform: translateY(-10px);
     border-color: var(--accent-violet);
-    box-shadow: 0 0 30px rgba(158, 0, 255, .18);
+    box-shadow: 0 0 30px rgba(97, 63, 220, .18);
 }
 .nav-card:hover i { color: var(--accent-violet); }
 .nav-card i { font-size: 2.2rem; color: var(--accent-blue); margin-bottom: 15px; transition: color 0.3s; }
@@ -375,14 +386,14 @@ header.main-header {
     transform: translateY(-3px);
 }
 .country-item.highlight {
-    background: rgba(158, 0, 255, 0.1);
+    background: rgba(97, 63, 220, 0.1);
     border-color: var(--accent-violet);
     color: var(--accent-violet);
     font-weight: 800;
 }
 
 .social-section { padding: 40px 10% 20px; text-align: center; position: relative; z-index: 10; }
-.social-section h2 { font-family: var(--font-display); font-size: 3rem; color: #ffffff; margin: 0 0 25px; letter-spacing: 4px; }
+.social-section h2 { font-family: var(--font-display); font-weight: var(--weight-display); font-size: 3rem; color: #ffffff; margin: 0 0 25px; letter-spacing: .035em; }
 .social-icons { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
 .social-link {
     text-decoration: none;
@@ -398,7 +409,7 @@ header.main-header {
     background: rgba(255,255,255,0.05);
     border: 1px solid var(--glass-border);
 }
-.social-link:hover { transform: scale(1.1) translateY(-5px); filter: drop-shadow(0 0 15px var(--accent-blue)); background: rgba(0, 232, 255, 0.1); border-color: var(--accent-blue); }
+.social-link:hover { transform: scale(1.1) translateY(-5px); filter: drop-shadow(0 0 15px var(--accent-blue)); background: rgba(0, 212, 255, 0.1); border-color: var(--accent-blue); }
 
 footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-size: 0.75rem; position: relative; z-index: 1; }
 
@@ -474,7 +485,8 @@ footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-s
 }
 
 .objeciones h2 {
-    font-family: var(--font-display, 'Bebas Neue', sans-serif);
+    font-family: var(--font-display, 'Oswald', sans-serif);
+    font-weight: var(--weight-display);
     font-size: clamp(1.8rem, 5vw, 2.6rem);
     letter-spacing: 1px;
     text-align: center;
@@ -524,16 +536,17 @@ footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-s
     text-align: center;
     padding: 40px 26px;
     border-radius: 20px;
-    border: 1px solid rgba(158, 0, 255, .3);
+    border: 1px solid rgba(97, 63, 220, .3);
     background:
-        radial-gradient(120% 140% at 50% 0%, rgba(158, 0, 255, .13), transparent 65%),
+        radial-gradient(120% 140% at 50% 0%, rgba(97, 63, 220, .13), transparent 65%),
         rgba(255, 255, 255, .02);
     position: relative;
     z-index: 1;
 }
 
 .cta-cierre h2 {
-    font-family: var(--font-display, 'Bebas Neue', sans-serif);
+    font-family: var(--font-display, 'Oswald', sans-serif);
+    font-weight: var(--weight-display);
     font-size: clamp(1.9rem, 5.5vw, 2.8rem);
     letter-spacing: 1px;
     margin: 0 0 12px;
@@ -585,7 +598,7 @@ footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-s
    ================================================================ */
 .form-card {
     background: rgba(255, 255, 255, .03);
-    border: 1px solid rgba(0, 232, 255, .25);
+    border: 1px solid rgba(0, 212, 255, .25);
     border-radius: 18px;
     padding: 28px 24px 30px;
     margin: 34px 0 10px;
@@ -636,7 +649,7 @@ footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-s
     padding: 15px;
     border: 2px solid var(--accent-violet);
     border-radius: 50px;
-    background: linear-gradient(90deg, var(--accent-violet), #c04bff);
+    background: linear-gradient(90deg, var(--accent-violet), #5634C9);
     color: #fff;
     font-family: inherit;
     font-weight: 700;
@@ -646,11 +659,11 @@ footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-s
     transition: box-shadow .3s ease;
 }
 
-.form-btn:hover { box-shadow: 0 0 25px rgba(158, 0, 255, .5); }
+.form-btn:hover { box-shadow: 0 0 25px rgba(97, 63, 220, .5); }
 .form-btn:disabled { opacity: .6; cursor: default; box-shadow: none; }
 
 .form-legal { margin: 16px 0 0; font-size: .72rem; line-height: 1.6; color: rgba(224, 224, 224, .4); }
-.form-legal a { color: rgba(0, 232, 255, .7); }
+.form-legal a { color: rgba(0, 212, 255, .7); }
 
 .form-ok { text-align: center; padding: 14px 0 4px; }
 .form-ok i { font-size: 2.6rem; color: #25d366; margin-bottom: 12px; }
@@ -674,14 +687,27 @@ footer { text-align: center; padding: 30px; color: rgba(255,255,255,0.3); font-s
     .form-row { flex-direction: column; gap: 0; }
 }
 
-.footer-link { color: rgba(0, 232, 255, .55); text-decoration: none; }
+.footer-link { color: rgba(0, 212, 255, .55); text-decoration: none; }
 .footer-link:hover { color: var(--accent-blue); }
 
 /* Con el menú abierto el header deja de ser un bloque opaco: si no,
    se dibuja un rectángulo negro al lado del panel traslúcido. */
 header.main-header.nav-abierta {
-    background: rgba(5, 5, 5, .55);
+    background: rgba(5, 5, 8, .55);
     backdrop-filter: blur(24px);
     -webkit-backdrop-filter: blur(24px);
     border-bottom-color: transparent;
+}
+
+
+/* Jerarquía de nuevos componentes: estas clases no fuerzan el rediseño
+   de encabezados locales de páginas existentes. */
+.title-primary { font-family: var(--font-display); font-weight: var(--weight-display); color: var(--text-primary); }
+.title-secondary { font-family: var(--font-secondary); font-weight: var(--weight-secondary); color: var(--text-primary); }
+@media (max-width: 620px) {
+    .header-logo { min-width: 0; gap: 10px; }
+    .header-logo img { flex-shrink: 0; height: 32px; }
+    .header-logo .logo-title { font-size: clamp(1rem, 4.1vw, 1.35rem); letter-spacing: .08em; line-height: 1.15; }
+    .header-logo .leyenda { font-size: clamp(.43rem, 1.6vw, .55rem); letter-spacing: 0; }
+    .menu-toggle { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; }
 }
