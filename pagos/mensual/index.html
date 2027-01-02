@@ -1351,6 +1351,12 @@ footer{padding-bottom:84px}
         const calcBtn = document.getElementById('calcBtn');
         calcBtn.addEventListener('click', async () => {
             if (errorEntrada()) { avisar(errorEntrada() + ' Corrige el dato antes de calcular.'); return; }
+            if (entrada.semillas === '' || entrada.horas === '') {
+                const hoja = document.getElementById('calcResult');
+                hoja.classList.remove('fuera'); hoja.parentElement.classList.remove('abierta');
+                avisar('Introduce las semillas y las horas válidas del mes. Escribe 0 si corresponde.');
+                return;
+            }
             const semillas = parseFloat(document.getElementById('calcSemillas').value) || 0;
             const horas = parseFloat(document.getElementById('calcHoras').value) || 0;
             const primerMes = document.getElementById('calcPrimerMes').checked;
